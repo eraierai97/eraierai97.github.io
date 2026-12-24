@@ -1,0 +1,1812 @@
+<!doctype html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eunmi Lee — Japanese-to-Korean Game, Webtoon &amp; Book Translator</title>
+<meta name="description" content="Portfolio of Eunmi Lee — Japanese-to-Korean game, webtoon and book translator with 11+ years of experience in translation, LQA and QC.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#BAD9DB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1517" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eunmi Lee — Japanese-to-Korean Game, Webtoon &amp; Book Translator">
+<meta property="og:description" content="Game, webtoon, drama and book translation in Japanese → Korean — 11+ years, LQA/QC, and 7 published books.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='5' fill='%231F4E54'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23BAD9DB' text-anchor='middle'%3EEL%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ==========================================================================
+   LOOK — three things this page could be:
+   1. A translator's proof sheet: ivory galley paper with blue-pencil margin marks.
+   2. A mint-clothbound folio: bookcloth in the LinkedIn banner's mint (#BAD9DB),
+      ivory endpapers, deep-teal ink and a serif contents page.
+   3. A reading desk by a window: pale mint daylight, dark ink, book jackets in a row.
+   Chosen: (2) the mint-clothbound folio — the banner's mint cloth wraps the hero and
+   the closing contact page; the ground is ivory paper (#FAFCFC); the page sits on a
+   wide editorial grid with hairline rules, italic folio numbers and a contents card,
+   and the book jackets stand on a shared shelf line. Dark mode is the same folio
+   with the reading lamp turned down.
+   ========================================================================== */
+:root{
+  color-scheme: light dark;
+  --bg:#FAFCFC;
+  --surface:#FFFFFF;
+  --surface-2:#F1F7F7;
+  --ink:#14191B;
+  --ink-2:#1F4E54;
+  --muted:#4E6467;
+  --line:rgba(20,25,27,.18);
+  --line-strong:rgba(20,25,27,.56);
+  --mint:#BAD9DB;
+  --mint-2:#E3F0F1;
+  --teal:#1F4E54;
+  --teal-2:#143A3F;
+  --on-teal:#FFFFFF;
+  --hero-bg:#BAD9DB;
+  --hero-ink:#14191B;
+  --hero-muted:#1F4E54;
+  --hero-line:rgba(20,25,27,.56);
+  --hero-tex:rgba(255,255,255,.16);
+  --ghost-hover:rgba(20,25,27,.09);
+  --shadow:0 26px 48px -34px rgba(20,25,27,.55);
+  --foot-bg:#14191B;
+  --foot-ink:#EAF3F3;
+  --foot-muted:#9FB6B9;
+  --font-display:"Bodoni Moda","Hahmlet","Noto Serif CJK KR","Noto Serif KR","Hiragino Mincho ProN","Yu Mincho","Liberation Serif",Georgia,"Times New Roman",serif;
+  --font-body:"Pretendard","Noto Sans CJK KR","Noto Sans KR","Apple SD Gothic Neo","Hiragino Sans","Yu Gothic","Liberation Sans",Arial,sans-serif;
+  --font-label:"Barlow Condensed","Pretendard","Noto Sans CJK KR","Liberation Sans",Arial,sans-serif;
+  --maxw:1120px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0D1517;
+    --surface:#131F23;
+    --surface-2:#16262B;
+    --ink:#E9F2F2;
+    --ink-2:#BFE3E6;
+    --muted:#9AB3B6;
+    --line:rgba(186,217,219,.2);
+    --line-strong:rgba(186,217,219,.62);
+    --mint:#2A555D;
+    --mint-2:#163036;
+    --teal:#9FD6DB;
+    --teal-2:#C4E8EB;
+    --on-teal:#0D1517;
+    --hero-bg:#1B4249;
+    --hero-ink:#EAF4F4;
+    --hero-muted:#BFE3E6;
+    --hero-line:rgba(186,217,219,.55);
+    --hero-tex:rgba(255,255,255,.05);
+    --ghost-hover:rgba(234,244,244,.12);
+    --shadow:0 26px 48px -28px rgba(0,0,0,.75);
+    --foot-bg:#070E10;
+    --foot-ink:#DCEBEC;
+    --foot-muted:#8AA3A6;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{margin:0}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:16px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow-wrap:break-word;
+}
+img{max-width:100%}
+a{color:inherit}
+button{font:inherit}
+::selection{background:var(--mint);color:#14191B}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+[hidden]{display:none !important}
+.sr-only{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+.wrap{width:min(var(--maxw),100% - 48px);margin-inline:auto}
+@media (max-width:600px){.wrap{width:calc(100% - 36px)}}
+
+.skip-link{position:absolute;left:12px;top:-64px;z-index:200;background:var(--teal);color:var(--on-teal);padding:10px 16px;text-decoration:none;border-radius:2px;font-weight:600;transition:top .2s ease}
+.skip-link:focus{top:10px}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:80;background:var(--bg);border-bottom:1px solid var(--line)}
+@supports ((backdrop-filter:blur(12px)) or (-webkit-backdrop-filter:blur(12px))){
+  .site-header{background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+}
+.header-inner{display:flex;align-items:center;gap:14px 24px;min-height:66px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);flex:none}
+.mono{width:34px;height:34px;display:grid;place-items:center;background:var(--teal);color:var(--on-teal);font-family:var(--font-display);font-size:15px;font-weight:600;letter-spacing:.02em;border-radius:2px;line-height:1}
+.brand-name{font-family:var(--font-display);font-size:19px;font-weight:500;letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.site-nav{display:flex;gap:2px 22px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.site-nav a{font-size:13.5px;font-weight:500;text-decoration:none;color:var(--ink-2);padding:10px 0;letter-spacing:.01em;border-bottom:1px solid transparent;white-space:nowrap}
+.site-nav a:hover{border-bottom-color:var(--teal)}
+.lang-switch{display:inline-flex;padding:3px;gap:2px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);flex:none}
+.lang-btn{appearance:none;border:0;background:transparent;color:var(--muted);font-family:var(--font-label);font-size:13px;font-weight:600;letter-spacing:.07em;min-width:46px;min-height:44px;padding:0 11px;border-radius:999px;cursor:pointer;line-height:1;transition:background .18s ease,color .18s ease}
+.lang-btn:hover{color:var(--ink)}
+.lang-btn[aria-pressed="true"]{background:var(--teal);color:var(--on-teal)}
+@media (max-width:980px){.site-nav{display:none}.lang-switch{margin-left:auto}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--hero-bg);color:var(--hero-ink);border-bottom:1px solid var(--hero-line);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:repeating-linear-gradient(0deg,var(--hero-tex) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,var(--hero-tex) 0 1px,transparent 1px 5px)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(900px 480px at 88% -20%,rgba(255,255,255,.3),transparent 65%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:end;padding:clamp(46px,7vw,92px) 0 clamp(44px,6vw,72px)}
+.hero-role{font-family:var(--font-label);font-size:clamp(12.5px,1.2vw,14px);font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--hero-muted);margin:0}
+.hero h1{font-family:var(--font-display);font-weight:500;font-size:clamp(54px,9.2vw,118px);line-height:.94;letter-spacing:-.025em;margin:16px 0 22px}
+.hero-lede{font-size:clamp(16.5px,1.45vw,19.5px);line-height:1.62;max-width:33em;margin:0;opacity:.95}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;font-family:var(--font-body);font-size:15px;font-weight:600;letter-spacing:.01em;text-decoration:none;border:1px solid transparent;border-radius:2px;cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--teal);color:var(--on-teal);border-color:var(--teal)}
+.btn-primary:hover{background:var(--teal-2);border-color:var(--teal-2)}
+.btn-ghost{background:transparent;color:var(--hero-ink);border-color:var(--hero-line)}
+.btn-ghost:hover{background:var(--ghost-hover)}
+.hero-facts{list-style:none;display:flex;flex-wrap:wrap;gap:6px 0;margin:28px 0 0;padding:0;font-size:13.5px;color:var(--hero-muted);font-weight:500}
+.hero-facts li{display:flex;align-items:center}
+.hero-facts li + li::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.7;margin:0 12px}
+
+.contents{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:2px;box-shadow:var(--shadow);padding:6px 24px 10px}
+.contents h2{font-family:var(--font-label);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:16px 0 6px}
+.contents ol{list-style:none;margin:0;padding:0}
+.contents a{display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:8px;padding:14px 0 13px;border-top:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:44px}
+.contents .num{grid-row:span 2;font-family:var(--font-display);font-style:italic;font-size:15px;color:var(--teal);line-height:1.5}
+.contents .t{font-family:var(--font-display);font-size:20px;font-weight:500;line-height:1.25;letter-spacing:-.005em}
+.contents .s{font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:2px}
+.contents a:hover .t{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);align-items:start}
+  .contents{max-width:520px}
+}
+
+/* ---------- stats ---------- */
+.stats-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-top:0}
+.stat{background:var(--bg);padding:24px 16px 22px;min-width:0}
+.stat b{display:block;font-family:var(--font-display);font-weight:500;font-size:clamp(30px,3.6vw,44px);line-height:1;letter-spacing:-.015em;color:var(--ink)}
+.stat span{display:block;margin-top:8px;font-size:12.5px;line-height:1.4;color:var(--muted)}
+@media (max-width:900px){.stats-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:18px 14px 16px}}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(56px,8vw,104px) 0;position:relative}
+.section--paper{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section[id]{scroll-margin-top:72px}
+.sec-head{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-items:baseline;margin-bottom:clamp(26px,4vw,46px)}
+.sec-folio{font-family:var(--font-display);font-style:italic;font-size:clamp(16px,1.8vw,22px);color:var(--teal);line-height:1}
+.sec-title{font-family:var(--font-display);font-weight:500;font-size:clamp(34px,4.8vw,56px);line-height:1.04;letter-spacing:-.02em;margin:0}
+.sec-lead{grid-column:2;margin:12px 0 0;max-width:46em;color:var(--muted);font-size:clamp(15px,1.3vw,16.5px)}
+@media (max-width:600px){.sec-lead{grid-column:1 / -1;margin-top:10px}}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 clamp(26px,3.5vw,38px)}
+.chip{appearance:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--line-strong);border-radius:999px;background:transparent;color:var(--ink);font-family:var(--font-body);font-size:14px;font-weight:600;letter-spacing:.01em;cursor:pointer;transition:background .18s ease,color .18s ease,border-color .18s ease}
+.chip .n{font-family:var(--font-label);font-size:12.5px;font-weight:600;letter-spacing:.03em;opacity:.62}
+.chip:hover{background:var(--mint-2)}
+.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:var(--on-teal)}
+.chip[aria-pressed="true"] .n{opacity:.82}
+
+/* ---------- galleries ---------- */
+.gallery + .gallery{margin-top:clamp(48px,6vw,76px)}
+.gallery-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--line-strong)}
+.gallery-head h3{font-family:var(--font-display);font-size:clamp(23px,2.8vw,31px);font-weight:500;letter-spacing:-.01em;line-height:1.15;margin:0}
+.gallery-head .note{font-size:13px;color:var(--muted);margin:0}
+
+.game-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.2vw,26px)}
+@media (max-width:760px){.game-grid{grid-template-columns:minmax(0,1fr)}}
+.game-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:2px;overflow:hidden;min-width:0;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease}
+.game-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line-strong)}
+.shot{position:relative;display:block;aspect-ratio:600/344;overflow:hidden;background:var(--mint-2)}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.game-card:hover .shot img{transform:scale(1.035)}
+.shot-tag,.shot-plat{position:absolute;top:12px;display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:2px;font-family:var(--font-label);font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;line-height:1}
+.shot-tag{left:12px;background:#FAFCFC;color:#14191B;box-shadow:0 1px 0 rgba(20,25,27,.12)}
+.shot-plat{right:12px;background:rgba(20,25,27,.84);color:#F4FAFA}
+.game-body{display:flex;flex-direction:column;flex:1;padding:20px 22px 12px}
+.game-title{font-family:var(--font-display);font-size:clamp(21px,2.2vw,27px);font-weight:500;line-height:1.16;letter-spacing:-.01em;margin:0}
+.game-alt{font-size:12.5px;color:var(--muted);margin:5px 0 0;line-height:1.45;word-break:keep-all}
+.game-meta{font-size:13.5px;color:var(--ink-2);margin:10px 0 0;line-height:1.5}
+.game-stats{display:flex;flex-wrap:wrap;gap:12px 28px;margin:16px 0 0;padding-top:15px;border-top:1px solid var(--line)}
+.gs{min-width:0;flex:1 1 130px}
+.gs b{display:block;font-family:var(--font-display);font-weight:500;font-size:clamp(26px,2.6vw,32px);line-height:1;letter-spacing:-.01em;color:var(--ink)}
+.gs span{display:block;margin-top:5px;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.game-desc{font-size:14px;line-height:1.6;color:var(--muted);margin:14px 0 0}
+.card-link{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding-top:10px;font-size:13.5px;font-weight:600;color:var(--teal);text-decoration:none}
+.card-link:hover{text-decoration:underline;text-underline-offset:4px}
+
+.also{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 36px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.also h4{font-family:var(--font-label);font-size:12.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-2);margin:0}
+.also .note{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+.also ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.also li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.also li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:1px;background:var(--teal)}
+@media (max-width:700px){.also{grid-template-columns:minmax(0,1fr)}}
+
+.books-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 26px}
+@media (max-width:980px){.books-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}}
+.book{display:flex;flex-direction:column;min-width:0}
+.cover-wrap{position:relative;display:flex;align-items:flex-end;justify-content:center;height:clamp(210px,22vw,268px);padding:6px 10px 16px;text-decoration:none}
+.cover-wrap::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--line-strong)}
+.cover-wrap img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;border-radius:1px;box-shadow:0 16px 26px -18px rgba(20,25,27,.55),0 2px 5px rgba(20,25,27,.14);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.cover-wrap:hover img{transform:translateY(-4px);box-shadow:0 24px 30px -18px rgba(20,25,27,.5),0 4px 8px rgba(20,25,27,.12)}
+@media (prefers-color-scheme: dark){
+  .cover-wrap img{box-shadow:0 16px 30px -14px rgba(0,0,0,.85),0 0 0 1px rgba(186,217,219,.16)}
+  .cover-wrap:hover img{box-shadow:0 24px 34px -14px rgba(0,0,0,.9),0 0 0 1px rgba(186,217,219,.28)}
+}
+.book-tag{align-self:flex-start;margin:14px 0 0;font-family:var(--font-label);font-size:11.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);line-height:1}
+.book-title{font-family:var(--font-display);font-size:17px;font-weight:600;line-height:1.4;letter-spacing:-.005em;margin:8px 0 0;word-break:keep-all}
+.book-gloss{font-size:13px;line-height:1.5;color:var(--muted);margin:7px 0 0}
+.book-pub{font-size:12.5px;color:var(--ink-2);margin:6px 0 0}
+.book .card-link{margin-top:4px;padding-top:0}
+.soon-cover{display:flex;flex-direction:column;justify-content:space-between;width:min(100%,168px);aspect-ratio:2/3;padding:16px 16px 18px;background:var(--mint);color:var(--hero-ink);border:1px solid var(--teal);box-shadow:0 16px 26px -18px rgba(20,25,27,.45);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.book--soon .cover-wrap:hover .soon-cover{transform:translateY(-4px)}
+.soon-top{font-family:var(--font-label);font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1.2}
+.soon-year{font-family:var(--font-display);font-style:italic;font-size:clamp(32px,3.4vw,44px);line-height:1}
+
+/* ---------- expertise ---------- */
+.expertise-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr);gap:clamp(28px,4.5vw,60px);align-items:start}
+@media (max-width:900px){.expertise-grid{grid-template-columns:minmax(0,1fr)}}
+.exp-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-strong)}
+.exp-item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 14px;padding:22px 0 24px;border-bottom:1px solid var(--line)}
+.exp-item .n{font-family:var(--font-display);font-style:italic;font-size:17px;color:var(--teal);line-height:1.5}
+.exp-item h3{font-family:var(--font-display);font-weight:500;font-size:clamp(21px,2.1vw,26px);line-height:1.2;letter-spacing:-.01em;margin:0 0 7px}
+.exp-item p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.65;max-width:44em}
+.workflow{background:var(--bg);border:1px solid var(--line);border-radius:2px;padding:24px 24px 14px}
+.workflow h3{font-family:var(--font-display);font-weight:500;font-size:clamp(23px,2.4vw,28px);margin:0 0 14px;letter-spacing:-.01em}
+.tool{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:0;padding:0 0 18px;border-bottom:1px solid var(--line-strong)}
+.tool b{font-family:var(--font-display);font-weight:500;font-size:clamp(32px,3.4vw,40px);line-height:1;letter-spacing:-.015em}
+.tool span{font-family:var(--font-label);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:2px 10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.55;color:var(--muted)}
+.steps li:last-child{border-bottom:0}
+.steps .sn{font-family:var(--font-display);font-style:italic;color:var(--teal);font-size:15px;line-height:1.5}
+.steps strong{display:block;color:var(--ink);font-weight:600;font-size:14px;line-height:1.4;margin-bottom:2px}
+
+/* ---------- timeline ---------- */
+.timeline{display:flex;flex-direction:column;gap:clamp(34px,4.5vw,52px)}
+.tl-group h3{display:flex;align-items:baseline;gap:12px;font-family:var(--font-display);font-weight:500;font-size:clamp(23px,2.8vw,30px);letter-spacing:-.01em;margin:0 0 12px;line-height:1.2}
+.tl-group h3 .count{font-family:var(--font-label);font-size:12px;font-weight:600;letter-spacing:.13em;color:var(--teal)}
+.tl-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-strong)}
+.tl-item{display:grid;grid-template-columns:168px minmax(0,1fr);gap:4px 28px;padding:20px 0 22px;border-bottom:1px solid var(--line)}
+.tl-date{font-family:var(--font-label);font-size:13.5px;font-weight:600;letter-spacing:.05em;color:var(--teal);margin:0;padding-top:3px;white-space:nowrap;line-height:1.5}
+.tl-role{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;font-size:16.5px;font-weight:700;line-height:1.4;margin:0 0 6px;letter-spacing:-.005em}
+.tl-org{font-size:14px;font-weight:600;color:var(--ink-2)}
+.tl-bullets{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.tl-bullets li{position:relative;padding-left:15px;font-size:14px;line-height:1.6;color:var(--muted)}
+.tl-bullets li::before{content:"";position:absolute;left:1px;top:.72em;width:6px;height:1px;background:var(--teal)}
+@media (max-width:640px){.tl-item{grid-template-columns:minmax(0,1fr);gap:4px}.tl-date{padding-top:0}}
+
+/* ---------- credentials ---------- */
+.cred-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.cred{background:var(--bg);border:1px solid var(--line);border-radius:2px;padding:24px 24px 26px;min-width:0}
+.cred h3{font-family:var(--font-label);font-size:12px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--teal);margin:0 0 14px}
+.cred p{margin:0;font-size:15px;line-height:1.65}
+.cred-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cred-list li{position:relative;padding-left:16px;font-size:15px;line-height:1.6}
+.cred-list li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:1px;background:var(--teal)}
+.cred-edu{grid-column:span 7}
+.cred-lang{grid-column:span 5}
+.cred-cert{grid-column:span 4}
+.cred-tools{grid-column:span 4}
+.cred-int{grid-column:span 4}
+.cred-tools p{font-family:var(--font-display);font-size:clamp(22px,2.4vw,28px);line-height:1.25;letter-spacing:-.01em}
+@media (max-width:900px){
+  .cred-edu,.cred-lang{grid-column:span 12}
+  .cred-cert{grid-column:span 7}
+  .cred-tools{grid-column:span 5}
+  .cred-int{grid-column:span 12}
+}
+@media (max-width:560px){.cred-cert,.cred-tools{grid-column:span 12}}
+
+/* ---------- contact ---------- */
+.contact{position:relative;overflow:hidden;background:var(--hero-bg);color:var(--hero-ink);border-top:1px solid var(--hero-line)}
+.contact::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:repeating-linear-gradient(0deg,var(--hero-tex) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,var(--hero-tex) 0 1px,transparent 1px 5px)}
+.contact .wrap{position:relative;z-index:1}
+.contact-inner{padding:clamp(56px,8vw,100px) 0 clamp(60px,8vw,96px)}
+.contact .sec-folio{display:block;margin-bottom:14px}
+.contact h2{font-family:var(--font-display);font-weight:500;font-size:clamp(38px,6.2vw,74px);line-height:1.04;letter-spacing:-.02em;margin:0 0 16px;max-width:14em}
+.contact .lead{font-size:clamp(16px,1.5vw,19px);line-height:1.6;max-width:36em;margin:0;opacity:.94}
+.email-label{font-family:var(--font-label);font-size:12px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--hero-muted);margin:34px 0 10px}
+.contact-row{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px}
+.email-link{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;background:var(--surface);color:var(--ink);border:1px solid var(--hero-line);border-radius:2px;font-family:var(--font-display);font-size:clamp(19px,2.2vw,26px);letter-spacing:0;text-decoration:none}
+.email-link:hover{text-decoration:underline;text-underline-offset:5px}
+.btn-copy svg{width:18px;height:18px;flex:none}
+.btn-copy.is-copied{background:var(--ink);border-color:var(--ink);color:var(--hero-bg)}
+.contact-status{min-height:1.4em;margin:14px 0 0;font-size:13.5px;color:var(--hero-muted)}
+@media (max-width:560px){.email-link{width:100%;justify-content:center}.contact-row .btn{flex:1 1 auto}}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--foot-bg);color:var(--foot-ink);padding:30px 0 calc(30px + env(safe-area-inset-bottom));font-size:13px;line-height:1.6}
+.footer-grid{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 32px;align-items:start}
+.foot-copy{font-family:var(--font-display);font-size:16px;margin:0}
+.foot-disc{color:var(--foot-muted);margin:0;max-width:64em;font-size:12.5px}
+.foot-top{color:var(--foot-ink);text-decoration:none;font-weight:600;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+.foot-top:hover{text-decoration:underline}
+@media (max-width:760px){.footer-grid{grid-template-columns:minmax(0,1fr)}.foot-top{justify-self:start}}
+
+/* ---------- motion ---------- */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1 !important;transform:none !important;transition:none !important}
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Eunmi Lee — home">
+      <span class="mono" aria-hidden="true">EL</span>
+      <span class="brand-name" data-i18n="brand">Eunmi Lee</span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#work" data-i18n="nav.work">Featured Works</a>
+      <a href="#expertise" data-i18n="nav.expertise">Expertise</a>
+      <a href="#experience" data-i18n="nav.experience">Career</a>
+      <a href="#credentials" data-i18n="nav.credentials">Credentials</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-aria="a11y.lang">
+      <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false" data-i18n-aria="lang.kr">KR</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" data-i18n-aria="lang.en">EN</button>
+      <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false" data-i18n-aria="lang.jp">JP</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hero-role" data-i18n="hero.role">Japanese → Korean Translator · Game, Webtoon &amp; Book · LQA / QC</p>
+        <h1 id="hero-name" data-i18n="hero.name">Eunmi Lee</h1>
+        <p class="hero-lede" data-i18n="hero.lede">For more than eleven years I have turned Japanese into Korean that reads as if it were written in it — for a game that passed one million copies worldwide within about 27 hours of launch, for webtoons and manga, for drama scripts and for seven published books.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#work" data-i18n="hero.ctaWork">See featured works</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="hero.ctaContact">Get in touch</a>
+        </div>
+        <ul class="hero-facts">
+          <li data-i18n="hero.f1">JLPT N1 — Perfect Score</li>
+          <li data-i18n="hero.f2">MEXT Scholar · Kyoto University</li>
+          <li data-i18n="hero.f3">Based in South Korea</li>
+        </ul>
+      </div>
+      <nav class="contents" aria-labelledby="contents-title">
+        <h2 id="contents-title" data-i18n="contents.title">Contents</h2>
+        <ol>
+          <li><a href="#work"><span class="num" aria-hidden="true">01</span><span class="t" data-i18n="contents.1t">Featured Works</span><span class="s" data-i18n="contents.1s">Games · Books · LQA &amp; QC</span></a></li>
+          <li><a href="#expertise"><span class="num" aria-hidden="true">02</span><span class="t" data-i18n="contents.2t">Expertise &amp; Workflow</span><span class="s" data-i18n="contents.2s">Specialisms · memoQ &amp; Phrase workflow</span></a></li>
+          <li><a href="#experience"><span class="num" aria-hidden="true">03</span><span class="t" data-i18n="contents.3t">Career Timeline</span><span class="s" data-i18n="contents.3s">2015 – present · 12 translation roles</span></a></li>
+          <li><a href="#credentials"><span class="num" aria-hidden="true">04</span><span class="t" data-i18n="contents.4t">Education &amp; Credentials</span><span class="s" data-i18n="contents.4s">Kyoto · Kyungsung · JLPT N1</span></a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============ KEY FACTS BAR ============ -->
+  <section aria-label="At a glance">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat"><b data-i18n="stats.1v">11+</b><span data-i18n="stats.1l">years of JP → KO translation</span></div>
+        <div class="stat"><b data-i18n="stats.2v">80+</b><span data-i18n="stats.2l">manga &amp; webtoon titles QC'd</span></div>
+        <div class="stat"><b data-i18n="stats.3v">20+</b><span data-i18n="stats.3l">manga &amp; webtoon titles translated</span></div>
+        <div class="stat"><b data-i18n="stats.4v">7</b><span data-i18n="stats.4l">books published (1 forthcoming)</span></div>
+        <div class="stat"><b data-i18n="stats.5v">N1</b><span data-i18n="stats.5l">JLPT · Perfect Score</span></div>
+        <div class="stat"><b data-i18n="stats.6v">MEXT</b><span data-i18n="stats.6l">Scholar · Kyoto University</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED WORKS ============ -->
+  <section class="section" id="work" aria-labelledby="works-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-folio" aria-hidden="true">01</span>
+        <h2 class="sec-title" id="works-title" data-i18n="works.title">Featured Works</h2>
+        <p class="sec-lead" data-i18n="works.lead">Selected titles from my CV — game releases in translation, LQA and QC, and book translations published in Korean. Tap any image to open the official page.</p>
+      </header>
+
+      <div class="filters" role="group" aria-label="Filter featured works">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true"><span data-i18n="filter.all">All</span><span class="n">11</span></button>
+        <button type="button" class="chip" data-filter="games" aria-pressed="false"><span data-i18n="filter.games">Games</span><span class="n">4</span></button>
+        <button type="button" class="chip" data-filter="lqaqc" aria-pressed="false"><span data-i18n="filter.lqaqc">LQA / QC</span><span class="n">2</span></button>
+        <button type="button" class="chip" data-filter="books" aria-pressed="false"><span data-i18n="filter.books">Books</span><span class="n">7</span></button>
+      </div>
+      <p class="sr-only" id="filter-live" aria-live="polite"></p>
+
+      <!-- ---- game gallery ---- -->
+      <div class="gallery" id="gallery-games" data-gallery="games">
+        <div class="gallery-head">
+          <h3 data-i18n="games.title">Game Credits</h3>
+          <p class="note" data-i18n="games.note">Official Steam store art · launch figures from official announcements</p>
+        </div>
+        <div class="game-grid">
+
+          <article class="game-card reveal" data-roles="translation" data-item="g1">
+            <a class="shot" href="https://store.steampowered.com/app/3562120/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/game-magical-princess.jpg" width="600" height="344" loading="lazy" decoding="async" alt="Magical Princess — official Steam store art" data-i18n-alt="g1.altimg">
+              <span class="shot-tag" data-i18n="g1.tag">Translation</span>
+              <span class="shot-plat">Steam</span>
+            </a>
+            <div class="game-body">
+              <h4 class="game-title" data-i18n="g1.title">Magical Princess</h4>
+              <p class="game-alt" data-i18n="g1.alt">JP: まじかる☆プリンセス</p>
+              <p class="game-meta" data-i18n="g1.meta">Dragonbaby · Released Apr 27, 2026</p>
+              <div class="game-stats">
+                <div class="gs"><b data-i18n="g1.s1v">300K+</b><span data-i18n="g1.s1l">copies sold</span></div>
+                <div class="gs"><b data-i18n="g1.s2v">97%</b><span data-i18n="g1.s2l">positive Korean Steam reviews</span></div>
+              </div>
+              <a class="card-link" href="https://store.steampowered.com/app/3562120/" target="_blank" rel="noopener noreferrer" data-i18n="g1.link">View on Steam ↗</a>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-roles="translation" data-item="g2">
+            <a class="shot" href="https://store.steampowered.com/app/4150720/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/game-pukey-goddess-shot-trick.jpg" width="600" height="344" loading="lazy" decoding="async" alt="PUKEY GODDESS SHOT TRICK — official Steam store art" data-i18n-alt="g2.altimg">
+              <span class="shot-tag" data-i18n="g2.tag">Translation</span>
+              <span class="shot-plat">Steam</span>
+            </a>
+            <div class="game-body">
+              <h4 class="game-title" data-i18n="g2.title">PUKEY GODDESS SHOT TRICK</h4>
+              <p class="game-alt" data-i18n="g2.alt">Steam (EN) title: Drunken Goddess Reflux</p>
+              <p class="game-meta" data-i18n="g2.meta">MANTRA · Released Dec 8, 2026</p>
+              <div class="game-stats">
+                <div class="gs"><b data-i18n="g2.s1v">1M</b><span data-i18n="g2.s1l">copies sold worldwide in ~27 hours (15 languages)</span></div>
+                <div class="gs"><b data-i18n="g2.s2v">95%</b><span data-i18n="g2.s2l">positive Korean Steam reviews</span></div>
+              </div>
+              <a class="card-link" href="https://store.steampowered.com/app/4150720/" target="_blank" rel="noopener noreferrer" data-i18n="g2.link">View on Steam ↗</a>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-roles="lqa" data-item="g3">
+            <a class="shot" href="https://store.steampowered.com/app/2454960/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/game-great-villainess-lily.jpg" width="600" height="344" loading="lazy" decoding="async" alt="The Great Villainess: Strategy of Lily — official Steam store art" data-i18n-alt="g3.altimg">
+              <span class="shot-tag" data-i18n="g3.tag">LQA</span>
+              <span class="shot-plat">Steam</span>
+            </a>
+            <div class="game-body">
+              <h4 class="game-title" data-i18n="g3.title">The Great Villainess: Strategy of Lily</h4>
+              <p class="game-alt" data-i18n="g3.alt">KR: 위대한 악녀: 릴리의 전략</p>
+              <p class="game-meta" data-i18n="g3.meta">Dragonbaby · Released Jul 23, 2025 · Turn-based strategy</p>
+              <p class="game-desc" data-i18n="g3.desc">Linguistic quality assurance (LQA) on the turn-based strategy title published by Alliance Arts.</p>
+              <a class="card-link" href="https://store.steampowered.com/app/2454960/" target="_blank" rel="noopener noreferrer" data-i18n="g3.link">View on Steam ↗</a>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-roles="qc" data-item="g4">
+            <a class="shot" href="https://store.steampowered.com/app/2914150/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/game-yunyun-syndrome.jpg" width="600" height="344" loading="lazy" decoding="async" alt="Yunyun Syndrome!? Rhythm Psychosis — official Steam store art" data-i18n-alt="g4.altimg">
+              <span class="shot-tag" data-i18n="g4.tag">QC</span>
+              <span class="shot-plat">Steam</span>
+            </a>
+            <div class="game-body">
+              <h4 class="game-title" data-i18n="g4.title">Yunyun Syndrome!? Rhythm Psychosis</h4>
+              <p class="game-alt" data-i18n="g4.alt">KR: 융융 전파 신드롬 · JP: ゆんゆん電波シンドローム</p>
+              <p class="game-meta" data-i18n="g4.meta">Dragonbaby · MANTRA · Released Apr 23, 2026 · Rhythm-adventure</p>
+              <p class="game-desc" data-i18n="g4.desc">Quality control (QC) on the rhythm-adventure title from Alliance Arts.</p>
+              <a class="card-link" href="https://store.steampowered.com/app/2914150/" target="_blank" rel="noopener noreferrer" data-i18n="g4.link">View on Steam ↗</a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="also">
+          <div>
+            <h4 data-i18n="also.title">Also in games &amp; apps</h4>
+            <p class="note" data-i18n="also.note">Titles not named in my CV</p>
+          </div>
+          <ul>
+            <li data-i18n="also.1">Racing game content — vehicle specs, design notes &amp; history (Andovar, 2025.07)</li>
+            <li data-i18n="also.2">Mobile mahjong &amp; RPG titles — JP→KO translation (enkoline, 2022.01–2022.08)</li>
+            <li data-i18n="also.3">Tarot app — JP→KO translation checker (glozinc, 2023.01–2023.03)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ---- books gallery ---- -->
+      <div class="gallery" id="gallery-books" data-gallery="books">
+        <div class="gallery-head">
+          <h3 data-i18n="books.title">Published Books</h3>
+          <p class="note" data-i18n="books.note">Covers from the official book pages (Aladin)</p>
+        </div>
+        <div class="books-grid">
+
+          <article class="book reveal" data-item="b1">
+            <a class="cover-wrap" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=178980110" target="_blank" rel="noopener noreferrer">
+              <img src="assets/book-child-brain-parents.jpg" width="420" height="601" loading="lazy" decoding="async" alt="Book cover: 아이의 뇌에 상처 입히는 부모들" data-i18n-alt="b1.cover">
+            </a>
+            <p class="book-tag" data-i18n="ui.tagBooks">Books</p>
+            <h4 class="book-title" lang="ko">아이의 뇌에 상처 입히는 부모들</h4>
+            <p class="book-gloss" data-i18n="b1.gloss">Parents Who Hurt Their Child’s Brain — parenting &amp; child psychiatry</p>
+            <p class="book-pub" data-i18n="b1.pub">Booklife · Jan 2019</p>
+            <a class="card-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=178980110" target="_blank" rel="noopener noreferrer" data-i18n="ui.aladin">View on Aladin ↗</a>
+          </article>
+
+          <article class="book reveal" data-item="b2">
+            <a class="cover-wrap" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=207129233" target="_blank" rel="noopener noreferrer">
+              <img src="assets/book-mom-wordsense.jpg" width="420" height="606" loading="lazy" decoding="async" alt="Book cover: 엄마의 말센스" data-i18n-alt="b2.cover">
+            </a>
+            <p class="book-tag" data-i18n="ui.tagBooks">Books</p>
+            <h4 class="book-title" lang="ko">엄마의 말센스</h4>
+            <p class="book-gloss" data-i18n="b2.gloss">A Mother's Sense of Words — parenting &amp; communication</p>
+            <p class="book-pub" data-i18n="b2.pub">Booklife · Sep 2019</p>
+            <a class="card-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=207129233" target="_blank" rel="noopener noreferrer" data-i18n="ui.aladin">View on Aladin ↗</a>
+          </article>
+
+          <article class="book reveal" data-item="b3">
+            <a class="cover-wrap" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=185675695" target="_blank" rel="noopener noreferrer">
+              <img src="assets/book-wax-tablet.jpg" width="420" height="560" loading="lazy" decoding="async" alt="Book cover: 나의 향을 담은 왁스 태블릿" data-i18n-alt="b3.cover">
+            </a>
+            <p class="book-tag" data-i18n="ui.tagBooks">Books</p>
+            <h4 class="book-title" lang="ko">나의 향을 담은 왁스 태블릿</h4>
+            <p class="book-gloss" data-i18n="b3.gloss">Wax Tablets That Hold Your Scent — aromatherapy crafts</p>
+            <p class="book-pub" data-i18n="b3.pub">Connects · Mar 2019</p>
+            <a class="card-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=185675695" target="_blank" rel="noopener noreferrer" data-i18n="ui.aladin">View on Aladin ↗</a>
+          </article>
+
+          <article class="book reveal" data-item="b4">
+            <a class="cover-wrap" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=240843934" target="_blank" rel="noopener noreferrer">
+              <img src="assets/book-plaster-diffuser.jpg" width="420" height="578" loading="lazy" decoding="async" alt="Book cover: 석고 방향제" data-i18n-alt="b4.cover">
+            </a>
+            <p class="book-tag" data-i18n="ui.tagBooks">Books</p>
+            <h4 class="book-title" lang="ko">석고 방향제</h4>
+            <p class="book-gloss" data-i18n="b4.gloss">Plaster Air Fresheners — handmade aromatherapy crafts</p>
+            <p class="book-pub" data-i18n="b4.pub">Connects · Jun 2020</p>
+            <a class="card-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=240843934" target="_blank" rel="noopener noreferrer" data-i18n="ui.aladin">View on Aladin ↗</a>
+          </article>
+
+          <article class="book reveal" data-item="b5">
+            <a class="cover-wrap" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=229484444" target="_blank" rel="noopener noreferrer">
+              <img src="assets/book-small-habits.jpg" width="420" height="617" loading="lazy" decoding="async" alt="Book cover: 노오력 하지 않아도 잘되는 사람에게는 작은 습관이 있다" data-i18n-alt="b5.cover">
+            </a>
+            <p class="book-tag" data-i18n="ui.tagBooks">Books</p>
+            <h4 class="book-title" lang="ko">노오력 하지 않아도 잘되는 사람에게는 작은 습관이 있다</h4>
+            <p class="book-gloss" data-i18n="b5.gloss">Small Habits of People Who Succeed Without Trying So Hard — self-help</p>
+            <p class="book-pub" data-i18n="b5.pub">Geuldham · Feb 2020</p>
+            <a class="card-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=229484444" target="_blank" rel="noopener noreferrer" data-i18n="ui.aladin">View on Aladin ↗</a>
+          </article>
+
+          <article class="book reveal" data-item="b6">
+            <a class="cover-wrap" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=240895541" target="_blank" rel="noopener noreferrer">
+              <img src="assets/book-no-easy-job.jpg" width="420" height="617" loading="lazy" decoding="async" alt="Book cover: 이 세상에 쉬운 일은 없다" data-i18n-alt="b6.cover">
+            </a>
+            <p class="book-tag" data-i18n="ui.tagBooks">Books</p>
+            <h4 class="book-title" lang="ko">이 세상에 쉬운 일은 없다</h4>
+            <p class="book-gloss" data-i18n="b6.gloss">No Job in This World Is Easy — novel</p>
+            <p class="book-pub" data-i18n="b6.pub">Samtoh · May 2020</p>
+            <a class="card-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=240895541" target="_blank" rel="noopener noreferrer" data-i18n="ui.aladin">View on Aladin ↗</a>
+          </article>
+
+          <article class="book reveal" data-item="b7">
+            <a class="cover-wrap" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=352787920" target="_blank" rel="noopener noreferrer">
+              <img src="assets/book-yokohama-coin-laundry.jpg" width="420" height="617" loading="lazy" decoding="async" alt="Book cover: 요코하마 코인 세탁소" data-i18n-alt="b7.cover">
+            </a>
+            <p class="book-tag" data-i18n="ui.tagBooks">Books</p>
+            <h4 class="book-title" lang="ko">요코하마 코인 세탁소</h4>
+            <p class="book-gloss" data-i18n="b7.gloss">Yokohama Coin Laundry — novel</p>
+            <p class="book-pub" data-i18n="b7.pub">Seosawon · Dec 2024</p>
+            <a class="card-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=352787920" target="_blank" rel="noopener noreferrer" data-i18n="ui.aladin">View on Aladin ↗</a>
+          </article>
+
+          <article class="book book--soon reveal" data-item="b8">
+            <div class="cover-wrap">
+              <div class="soon-cover" aria-hidden="true">
+                <span class="soon-top" data-i18n="b8.tag">Forthcoming</span>
+                <span class="soon-year">2027</span>
+              </div>
+            </div>
+            <p class="book-tag" data-i18n="ui.tagBooks">Books</p>
+            <h4 class="book-title" data-i18n="b8.title">Parenting &amp; child-education book</h4>
+            <p class="book-gloss" data-i18n="b8.gloss">Translation completed · coming in 2027</p>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERTISE & WORKFLOW ============ -->
+  <section class="section section--paper" id="expertise" aria-labelledby="expertise-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-folio" aria-hidden="true">02</span>
+        <h2 class="sec-title" id="expertise-title" data-i18n="expertise.title">Expertise &amp; Workflow</h2>
+        <p class="sec-lead" data-i18n="expertise.lead">What I bring to a project — and how I work.</p>
+      </header>
+      <div class="expertise-grid">
+        <ol class="exp-list">
+          <li class="exp-item reveal">
+            <span class="n" aria-hidden="true">01</span>
+            <div><h3 data-i18n="e1t">Game Localization &amp; LQA / QC</h3><p data-i18n="e1d">JP→KO translation, linguistic quality assurance and proofreading — from indie titles to million-copy releases, with genre-specific voice and character consistency.</p></div>
+          </li>
+          <li class="exp-item reveal">
+            <span class="n" aria-hidden="true">02</span>
+            <div><h3 data-i18n="e2t">Webtoon &amp; Manga</h3><p data-i18n="e2d">80+ manga and webtoon titles QC'd and 20+ translated (JP→KO), plus evaluation of sample tests for incoming manga translators.</p></div>
+          </li>
+          <li class="exp-item reveal">
+            <span class="n" aria-hidden="true">03</span>
+            <div><h3 data-i18n="e3t">Books &amp; Literary Translation</h3><p data-i18n="e3d">Seven published translations from Japanese — parenting, self-help, craft and literary fiction — with a new parenting title due in 2027.</p></div>
+          </li>
+          <li class="exp-item reveal">
+            <span class="n" aria-hidden="true">04</span>
+            <div><h3 data-i18n="e4t">Drama, Film &amp; Subtitles</h3><p data-i18n="e4d">Drama scripts (including Thai dramas localized from Japanese), subtitles for a Gen Hoshino concert film, and translation supervision for two Japanese films released in Korea.</p></div>
+          </li>
+          <li class="exp-item reveal">
+            <span class="n" aria-hidden="true">05</span>
+            <div><h3 data-i18n="e5t">Glossary &amp; Style Guides</h3><p data-i18n="e5d">Terminology, tone and consistency managed across long series — with accurate deadlines and fast turnaround on feedback.</p></div>
+          </li>
+        </ol>
+
+        <aside class="workflow reveal" aria-labelledby="wf-title">
+          <h3 id="wf-title" data-i18n="wf.title">How I work</h3>
+          <p class="tool"><b>memoQ · Memsource (Phrase)</b><span data-i18n="wf.toolLabel">CAT tools</span></p>
+          <ol class="steps">
+            <li><span class="sn" aria-hidden="true">01</span><div><strong data-i18n="st1t">Brief &amp; references</strong><span data-i18n="st1d">Source files, glossary, style guide and character notes reviewed first.</span></div></li>
+            <li><span class="sn" aria-hidden="true">02</span><div><strong data-i18n="st2t">Translation in memoQ &amp; Phrase</strong><span data-i18n="st2d">Working against the client’s glossary and translation memory for consistent terminology.</span></div></li>
+            <li><span class="sn" aria-hidden="true">03</span><div><strong data-i18n="st3t">Self-QC</strong><span data-i18n="st3d">A second pass for voice, register, natural spoken Korean and term consistency.</span></div></li>
+            <li><span class="sn" aria-hidden="true">04</span><div><strong data-i18n="st4t">Delivery &amp; feedback</strong><span data-i18n="st4d">On-time delivery and quick incorporation of client or LQA feedback.</span></div></li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAREER TIMELINE ============ -->
+  <section class="section" id="experience" aria-labelledby="career-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-folio" aria-hidden="true">03</span>
+        <h2 class="sec-title" id="career-title" data-i18n="career.title">Career Timeline</h2>
+        <p class="sec-lead" data-i18n="career.lead">Translation, localization and publishing work from 2015 to the present — plus earlier export-sales experience. Dates follow my CV.</p>
+      </header>
+
+      <div class="timeline">
+
+        <section class="tl-group" aria-labelledby="grp1-title">
+          <h3 id="grp1-title"><span data-i18n="grp1">Games, Webtoon &amp; Media</span><span class="count">01–10</span></h3>
+          <ol class="tl-list">
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e1.date">2025.07 – Present</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e1.role">Freelance Translator / QC / LQA</span><span class="tl-org" data-i18n="e1.org">Dragonbaby (Japan)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e1.b1">JP→KO translation, QC and LQA for game, webtoon, novel and drama localization</li>
+                  <li data-i18n="e1.b2">Translation: Magical Princess (game)</li>
+                  <li data-i18n="e1.b3">LQA: The Great Villainess: Strategy of Lily (turn-based strategy game)</li>
+                  <li data-i18n="e1.b4">QC: Yunyun Syndrome!? (game)</li>
+                  <li data-i18n="e1.b5">Genre-specific voice, tone and character consistency; natural spoken Korean and cultural nuance</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e2.date">2025.01 – Present</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e2.role">Freelance Translator / QC</span><span class="tl-org" data-i18n="e2.org">MANTRA (Japan)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e2.b1">JP→KO translation: PUKEY GODDESS SHOT TRICK (game); romance fantasy webtoons</li>
+                  <li data-i18n="e2.b2">QC: Yunyun Syndrome!? (game)</li>
+                  <li data-i18n="e2.b3">Game LQA, QC and proofreading</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e3.date">2021.10 – Present</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e3.role">Translator &amp; Quality Evaluator</span><span class="tl-org" data-i18n="e3.org">Voithru (Seoul, Korea)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e3.b1">Translated and QC'd 400+ episodes of KO→JP romance fantasy and fantasy web novels</li>
+                  <li data-i18n="e3.b2">JP→KO QC for 80+ manga and webtoon titles; translation for 20+ titles</li>
+                  <li data-i18n="e3.b3">Evaluates applicant sample tests for Japanese manga translation projects</li>
+                  <li data-i18n="e3.b4">Glossary and style-guide management; corpus, transcription and evaluation guidelines</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e4.date">2024.03 – 2025.12</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e4.role">Translator</span><span class="tl-org" data-i18n="e4.org">Dream Factory Co., Ltd. (Seoul, Korea)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e4.b1">JP→KO translation of drama scripts</li>
+                  <li data-i18n="e4.b2">JP→KO translation of Japanese-localized Thai drama scripts</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e5.date">2025.07 – 2025.09</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e5.role">Native Checker</span><span class="tl-org" data-i18n="e5.org">Film Release Projects</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e5.b1">Korean translation supervision for two Japanese films released in Korea</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e6.date">2025.07 – 2025.09</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e6.role">Subtitle Translator</span><span class="tl-org" data-i18n="e6.org">JVCKENWOOD Video Tech Corporation</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e6.b1">Subtitles for intermission videos at Gen Hoshino’s concert in Korea</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e7.date">2025.07</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e7.role">Translator</span><span class="tl-org" data-i18n="e7.org">Andovar</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e7.b1">Racing game content — vehicle specs, design notes and history texts</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e8.date">2023.10 – 2025.05</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e8.role">Translator &amp; Instructor</span><span class="tl-org" data-i18n="e8.org">Reailab (Seoul, Korea)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e8.b1">Translated 3 BL manga titles (JP→KO)</li>
+                  <li data-i18n="e8.b2">JP→KO comic translation instructor</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e9.date">2024.01 – 2024.12</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e9.role">Native Checker</span><span class="tl-org" data-i18n="e9.org">Private Project</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e9.b1">Native Korean proofreading for 3 drama titles</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e10.date">2022.01 – 2023.03</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e10.role">Translator / Checker</span><span class="tl-org" data-i18n="e10.org">glozinc / enkoline (Seoul, Korea)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e10.b1">glozinc (2023.01 – 2023.03): JP→KO translation checker for a tarot app</li>
+                  <li data-i18n="e10.b2">enkoline (2022.01 – 2022.08): JP→KO translation of mobile mahjong and RPG game titles</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="tl-group" aria-labelledby="grp2-title">
+          <h3 id="grp2-title"><span data-i18n="grp2">Books &amp; Web Novels</span><span class="count">11–12</span></h3>
+          <ol class="tl-list">
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e11.date">2018.08 – Present</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e11.role">Book Translator</span><span class="tl-org" data-i18n="e11.org">translation.co.kr (Seoul, Korea)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e11.b1">Seven books translated from Japanese and published in Korean (2019–2024) — parenting, self-help, craft and fiction</li>
+                  <li data-i18n="e11.b2">A parenting and child-education book translated, forthcoming in 2027</li>
+                </ul>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e12.date">2015.05 – 2017.05</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e12.role">Web Novel Translator</span><span class="tl-org" data-i18n="e12.org">nexcube &amp; ruvill (Seoul, Korea)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e12.b1">nexcube (2016.02 – 2017.05): translated 10 BL novel titles (JP→KO)</li>
+                  <li data-i18n="e12.b2">ruvill (2015.05 – 2015.10): translated 2 BL novel titles (JP→KO)</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="tl-group" aria-labelledby="grp3-title">
+          <h3 id="grp3-title"><span data-i18n="grp3">Earlier Career</span><span class="count">13</span></h3>
+          <ol class="tl-list">
+            <li class="tl-item reveal">
+              <p class="tl-date" data-i18n="e13.date">2002.03 – 2008.02</p>
+              <div class="tl-body">
+                <h4 class="tl-role"><span data-i18n="e13.role">Overseas Sales Manager</span><span class="tl-org" data-i18n="e13.org">YOURZ Co., Ltd. (Anyang, Korea)</span></h4>
+                <ul class="tl-bullets">
+                  <li data-i18n="e13.b1">Six years in export sales of outdoor products (Coleman tents, sleeping bags, tables and grills)</li>
+                  <li data-i18n="e13.b2">Overseas buyer communication, order and delivery tracking, and quality inspection</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION & CREDENTIALS ============ -->
+  <section class="section section--paper" id="credentials" aria-labelledby="cred-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-folio" aria-hidden="true">04</span>
+        <h2 class="sec-title" id="cred-title" data-i18n="cred.title">Education &amp; Credentials</h2>
+        <p class="sec-lead" data-i18n="cred.lead">Academic background, language qualifications and the tools I use.</p>
+      </header>
+
+      <div class="cred-grid">
+        <article class="cred cred-edu reveal">
+          <h3 data-i18n="eduTitle">Education</h3>
+          <ul class="cred-list">
+            <li data-i18n="edu1">B.A., Japanese Language &amp; Literature — Kyungsung University, Busan, Korea · 2002</li>
+            <li data-i18n="edu2">MEXT Research Student, Japanese Language &amp; Culture — Kyoto University, Kyoto, Japan · 2001</li>
+          </ul>
+        </article>
+        <article class="cred cred-lang reveal">
+          <h3 data-i18n="langTitle">Languages</h3>
+          <ul class="cred-list">
+            <li data-i18n="lang1">Korean — Native</li>
+            <li data-i18n="lang2">Japanese — C2 / Proficient · JLPT N1 (Perfect Score)</li>
+          </ul>
+        </article>
+        <article class="cred cred-cert reveal">
+          <h3 data-i18n="certTitle">Certification</h3>
+          <p data-i18n="cert1">JLPT N1 — Perfect Score (Japanese Language Proficiency Test, Level 1)</p>
+        </article>
+        <article class="cred cred-tools reveal">
+          <h3 data-i18n="toolTitle">Tools</h3>
+          <p data-i18n="tool1">memoQ · Memsource (Phrase) — CAT tools</p>
+        </article>
+        <article class="cred cred-int reveal">
+          <h3 data-i18n="intTitle">Interests</h3>
+          <p data-i18n="int1">Web novels &amp; fiction · RPG &amp; indie games · Music (indie, new-age piano)</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-inner">
+      <span class="sec-folio" aria-hidden="true">05</span>
+      <h2 id="contact-title" data-i18n="contact.title">Let’s work together.</h2>
+      <p class="lead" data-i18n="contact.lead">For game localization, LQA/QC, webtoon, drama or book translation, email me or reach out on LinkedIn.</p>
+      <p class="email-label" data-i18n="contact.emailLabel">Email</p>
+      <div class="contact-row">
+        <a class="email-link" href="mailto:sizkulee@naver.com">sizkulee@naver.com</a>
+        <button type="button" class="btn btn-primary btn-copy" id="copy-email" aria-describedby="copy-status">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M5 15V5.5A1.5 1.5 0 0 1 6.5 4H15"/></svg>
+          <span id="copy-label" data-i18n="contact.copy">Copy email</span>
+        </button>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/eunmi-lee-j-49982b2aa/" target="_blank" rel="noopener noreferrer" data-i18n="contact.link">LinkedIn ↗</a>
+      </div>
+      <p class="contact-status" id="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <p class="foot-copy" data-i18n="footer.copy">© 2026 Eunmi Lee.</p>
+    <p class="foot-disc" data-i18n="footer.disc">Game titles, logos, cover art and storefront images are shown for portfolio identification only; all rights belong to their respective owners.</p>
+    <a class="foot-top" href="#top" data-i18n="footer.top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var I18N = /*__I18N__*/{
+ "en": {
+  "doc.title": "Eunmi Lee — Japanese-to-Korean Game, Webtoon & Book Translator",
+  "meta.desc": "Portfolio of Eunmi Lee — Japanese-to-Korean game, webtoon and book translator with 11+ years of experience in translation, LQA and QC.",
+  "a11y.skip": "Skip to content",
+  "a11y.lang": "Choose language",
+  "a11y.copied": "Email address copied to clipboard.",
+  "a11y.copyfail": "Could not copy automatically. Please select the email address and copy it.",
+  "brand": "Eunmi Lee",
+  "nav.work": "Featured Works",
+  "nav.expertise": "Expertise",
+  "nav.experience": "Career",
+  "nav.credentials": "Credentials",
+  "nav.contact": "Contact",
+  "lang.kr": "한국어로 보기",
+  "lang.en": "View in English",
+  "lang.jp": "日本語で見る",
+  "hero.role": "Japanese → Korean Translator · Game, Webtoon & Book · LQA / QC",
+  "hero.name": "Eunmi Lee",
+  "hero.lede": "For more than eleven years I have turned Japanese into Korean that reads as if it were written in it — for a game that passed one million copies worldwide within about 27 hours of launch, for webtoons and manga, for drama scripts and for seven published books.",
+  "hero.ctaWork": "See featured works",
+  "hero.ctaContact": "Get in touch",
+  "hero.f1": "JLPT N1 — Perfect Score",
+  "hero.f2": "MEXT Scholar · Kyoto University",
+  "hero.f3": "Based in South Korea",
+  "contents.title": "Contents",
+  "contents.1t": "Featured Works",
+  "contents.1s": "Games · Books · LQA & QC",
+  "contents.2t": "Expertise & Workflow",
+  "contents.2s": "Specialisms · memoQ & Phrase workflow",
+  "contents.3t": "Career Timeline",
+  "contents.3s": "2015 – present · 12 translation roles",
+  "contents.4t": "Education & Credentials",
+  "contents.4s": "Kyoto · Kyungsung · JLPT N1",
+  "stats.1v": "11+",
+  "stats.1l": "years of JP → KO translation",
+  "stats.2v": "80+",
+  "stats.2l": "manga & webtoon titles QC’d",
+  "stats.3v": "20+",
+  "stats.3l": "manga & webtoon titles translated",
+  "stats.4v": "7",
+  "stats.4l": "books published (1 forthcoming)",
+  "stats.5v": "N1",
+  "stats.5l": "JLPT · Perfect Score",
+  "stats.6v": "MEXT",
+  "stats.6l": "Scholar · Kyoto University",
+  "works.title": "Featured Works",
+  "works.lead": "Selected titles from my CV — game releases in translation, LQA and QC, and book translations published in Korean. Tap any image to open the official page.",
+  "filter.all": "All",
+  "filter.games": "Games",
+  "filter.lqaqc": "LQA / QC",
+  "filter.books": "Books",
+  "filter.live.all": "Showing all 11 featured works.",
+  "filter.live.games": "Showing 4 game credits.",
+  "filter.live.lqaqc": "Showing 2 LQA and QC game credits.",
+  "filter.live.books": "Showing 7 published books and 1 forthcoming title.",
+  "games.title": "Game Credits",
+  "games.note": "Official Steam store art · launch figures from official announcements",
+  "g1.tag": "Translation",
+  "g1.title": "Magical Princess",
+  "g1.alt": "JP: まじかる☆プリンセス",
+  "g1.meta": "Dragonbaby · Released Apr 27, 2026",
+  "g1.s1v": "300K+",
+  "g1.s1l": "copies sold",
+  "g1.s2v": "97%",
+  "g1.s2l": "positive Korean Steam reviews",
+  "g1.link": "View on Steam ↗",
+  "g1.altimg": "Magical Princess — official Steam store art",
+  "g2.tag": "Translation",
+  "g2.title": "PUKEY GODDESS SHOT TRICK",
+  "g2.alt": "Steam (EN) title: Drunken Goddess Reflux",
+  "g2.meta": "MANTRA · Released Dec 8, 2026",
+  "g2.s1v": "1M",
+  "g2.s1l": "copies sold worldwide in ~27 hours (15 languages)",
+  "g2.s2v": "95%",
+  "g2.s2l": "positive Korean Steam reviews",
+  "g2.link": "View on Steam ↗",
+  "g2.altimg": "PUKEY GODDESS SHOT TRICK — official Steam store art",
+  "g3.tag": "LQA",
+  "g3.title": "The Great Villainess: Strategy of Lily",
+  "g3.alt": "KR: 위대한 악녀: 릴리의 전략",
+  "g3.meta": "Dragonbaby · Released Jul 23, 2025 · Turn-based strategy",
+  "g3.desc": "Linguistic quality assurance (LQA) on the turn-based strategy title published by Alliance Arts.",
+  "g3.link": "View on Steam ↗",
+  "g3.altimg": "The Great Villainess: Strategy of Lily — official Steam store art",
+  "g4.tag": "QC",
+  "g4.title": "Yunyun Syndrome!? Rhythm Psychosis",
+  "g4.alt": "KR: 융융 전파 신드롬 · JP: ゆんゆん電波シンドローム",
+  "g4.meta": "Dragonbaby · MANTRA · Released Apr 23, 2026 · Rhythm-adventure",
+  "g4.desc": "Quality control (QC) on the rhythm-adventure title from Alliance Arts.",
+  "g4.link": "View on Steam ↗",
+  "g4.altimg": "Yunyun Syndrome!? Rhythm Psychosis — official Steam store art",
+  "also.title": "Also in games & apps",
+  "also.note": "Titles not named in my CV",
+  "also.1": "Racing game content — vehicle specs, design notes & history (Andovar, 2025.07)",
+  "also.2": "Mobile mahjong & RPG titles — JP→KO translation (enkoline, 2022.01–2022.08)",
+  "also.3": "Tarot app — JP→KO translation checker (glozinc, 2023.01–2023.03)",
+  "books.title": "Published Books",
+  "books.note": "Covers from the official book pages (Aladin)",
+  "ui.aladin": "View on Aladin ↗",
+  "ui.tagBooks": "Books",
+  "b1.gloss": "Parents Who Hurt Their Child’s Brain — parenting & child psychiatry",
+  "b1.pub": "Booklife · Jan 2019",
+  "b1.cover": "Book cover: 아이의 뇌에 상처 입히는 부모들",
+  "b2.gloss": "A Mother’s Sense of Words — parenting & communication",
+  "b2.pub": "Booklife · Sep 2019",
+  "b2.cover": "Book cover: 엄마의 말센스",
+  "b3.gloss": "Wax Tablets That Hold Your Scent — aromatherapy crafts",
+  "b3.pub": "Connects · Mar 2019",
+  "b3.cover": "Book cover: 나의 향을 담은 왁스 태블릿",
+  "b4.gloss": "Plaster Air Fresheners — handmade aromatherapy crafts",
+  "b4.pub": "Connects · Jun 2020",
+  "b4.cover": "Book cover: 석고 방향제",
+  "b5.gloss": "Small Habits of People Who Succeed Without Trying So Hard — self-help",
+  "b5.pub": "Geuldham · Feb 2020",
+  "b5.cover": "Book cover: 노오력 하지 않아도 잘되는 사람에게는 작은 습관이 있다",
+  "b6.gloss": "No Job in This World Is Easy — novel",
+  "b6.pub": "Samtoh · May 2020",
+  "b6.cover": "Book cover: 이 세상에 쉬운 일은 없다",
+  "b7.gloss": "Yokohama Coin Laundry — novel",
+  "b7.pub": "Seosawon · Dec 2024",
+  "b7.cover": "Book cover: 요코하마 코인 세탁소",
+  "b8.tag": "Forthcoming",
+  "b8.title": "Parenting & child-education book",
+  "b8.gloss": "Translation completed · coming in 2027",
+  "expertise.title": "Expertise & Workflow",
+  "expertise.lead": "What I bring to a project — and how I work.",
+  "e1t": "Game Localization & LQA / QC",
+  "e1d": "JP→KO translation, linguistic quality assurance and proofreading — from indie titles to million-copy releases, with genre-specific voice and character consistency.",
+  "e2t": "Webtoon & Manga",
+  "e2d": "80+ manga and webtoon titles QC’d and 20+ translated (JP→KO), plus evaluation of sample tests for incoming manga translators.",
+  "e3t": "Books & Literary Translation",
+  "e3d": "Seven published translations from Japanese — parenting, self-help, craft and literary fiction — with a new parenting title due in 2027.",
+  "e4t": "Drama, Film & Subtitles",
+  "e4d": "Drama scripts (including Thai dramas localized from Japanese), subtitles for a Gen Hoshino concert film, and translation supervision for two Japanese films released in Korea.",
+  "e5t": "Glossary & Style Guides",
+  "e5d": "Terminology, tone and consistency managed across long series — with accurate deadlines and fast turnaround on feedback.",
+  "wf.title": "How I work",
+  "wf.toolLabel": "CAT tools",
+  "st1t": "Brief & references",
+  "st1d": "Source files, glossary, style guide and character notes reviewed first.",
+  "st2t": "Translation in memoQ & Phrase",
+  "st2d": "Working against the client’s glossary and translation memory for consistent terminology.",
+  "st3t": "Self-QC",
+  "st3d": "A second pass for voice, register, natural spoken Korean and term consistency.",
+  "st4t": "Delivery & feedback",
+  "st4d": "On-time delivery and quick incorporation of client or LQA feedback.",
+  "career.title": "Career Timeline",
+  "career.lead": "Translation, localization and publishing work from 2015 to the present — plus earlier export-sales experience. Dates follow my CV.",
+  "grp1": "Games, Webtoon & Media",
+  "grp2": "Books & Web Novels",
+  "grp3": "Earlier Career",
+  "e1.role": "Freelance Translator / QC / LQA",
+  "e1.org": "Dragonbaby (Japan)",
+  "e1.date": "2025.07 – Present",
+  "e1.b1": "JP→KO translation, QC and LQA for game, webtoon, novel and drama localization",
+  "e1.b2": "Translation: Magical Princess (game)",
+  "e1.b3": "LQA: The Great Villainess: Strategy of Lily (turn-based strategy game)",
+  "e1.b4": "QC: Yunyun Syndrome!? (game)",
+  "e1.b5": "Genre-specific voice, tone and character consistency; natural spoken Korean and cultural nuance",
+  "e2.role": "Freelance Translator / QC",
+  "e2.org": "MANTRA (Japan)",
+  "e2.date": "2025.01 – Present",
+  "e2.b1": "JP→KO translation: PUKEY GODDESS SHOT TRICK (game); romance fantasy webtoons",
+  "e2.b2": "QC: Yunyun Syndrome!? (game)",
+  "e2.b3": "Game LQA, QC and proofreading",
+  "e3.role": "Translator & Quality Evaluator",
+  "e3.org": "Voithru (Seoul, Korea)",
+  "e3.date": "2021.10 – Present",
+  "e3.b1": "Translated and QC’d 400+ episodes of KO→JP romance fantasy and fantasy web novels",
+  "e3.b2": "JP→KO QC for 80+ manga and webtoon titles; translation for 20+ titles",
+  "e3.b3": "Evaluates applicant sample tests for Japanese manga translation projects",
+  "e3.b4": "Glossary and style-guide management; corpus, transcription and evaluation guidelines",
+  "e4.role": "Translator",
+  "e4.org": "Dream Factory Co., Ltd. (Seoul, Korea)",
+  "e4.date": "2024.03 – 2025.12",
+  "e4.b1": "JP→KO translation of drama scripts",
+  "e4.b2": "JP→KO translation of Japanese-localized Thai drama scripts",
+  "e5.role": "Native Checker",
+  "e5.org": "Film Release Projects",
+  "e5.date": "2025.07 – 2025.09",
+  "e5.b1": "Korean translation supervision for two Japanese films released in Korea",
+  "e6.role": "Subtitle Translator",
+  "e6.org": "JVCKENWOOD Video Tech Corporation",
+  "e6.date": "2025.07 – 2025.09",
+  "e6.b1": "Subtitles for intermission videos at Gen Hoshino’s concert in Korea",
+  "e7.role": "Translator",
+  "e7.org": "Andovar",
+  "e7.date": "2025.07",
+  "e7.b1": "Racing game content — vehicle specs, design notes and history texts",
+  "e8.role": "Translator & Instructor",
+  "e8.org": "Reailab (Seoul, Korea)",
+  "e8.date": "2023.10 – 2025.05",
+  "e8.b1": "Translated 3 BL manga titles (JP→KO)",
+  "e8.b2": "JP→KO comic translation instructor",
+  "e9.role": "Native Checker",
+  "e9.org": "Private Project",
+  "e9.date": "2024.01 – 2024.12",
+  "e9.b1": "Native Korean proofreading for 3 drama titles",
+  "e10.role": "Translator / Checker",
+  "e10.org": "glozinc / enkoline (Seoul, Korea)",
+  "e10.date": "2022.01 – 2023.03",
+  "e10.b1": "glozinc (2023.01 – 2023.03): JP→KO translation checker for a tarot app",
+  "e10.b2": "enkoline (2022.01 – 2022.08): JP→KO translation of mobile mahjong and RPG game titles",
+  "e11.role": "Book Translator",
+  "e11.org": "translation.co.kr (Seoul, Korea)",
+  "e11.date": "2018.08 – Present",
+  "e11.b1": "Seven books translated from Japanese and published in Korean (2019–2024) — parenting, self-help, craft and fiction",
+  "e11.b2": "A parenting and child-education book translated, forthcoming in 2027",
+  "e12.role": "Web Novel Translator",
+  "e12.org": "nexcube & ruvill (Seoul, Korea)",
+  "e12.date": "2015.05 – 2017.05",
+  "e12.b1": "nexcube (2016.02 – 2017.05): translated 10 BL novel titles (JP→KO)",
+  "e12.b2": "ruvill (2015.05 – 2015.10): translated 2 BL novel titles (JP→KO)",
+  "e13.role": "Overseas Sales Manager",
+  "e13.org": "YOURZ Co., Ltd. (Anyang, Korea)",
+  "e13.date": "2002.03 – 2008.02",
+  "e13.b1": "Six years in export sales of outdoor products (Coleman tents, sleeping bags, tables and grills)",
+  "e13.b2": "Overseas buyer communication, order and delivery tracking, and quality inspection",
+  "cred.title": "Education & Credentials",
+  "cred.lead": "Academic background, language qualifications and the tools I use.",
+  "eduTitle": "Education",
+  "edu1": "B.A., Japanese Language & Literature — Kyungsung University, Busan, Korea · 2002",
+  "edu2": "MEXT Research Student, Japanese Language & Culture — Kyoto University, Kyoto, Japan · 2001",
+  "langTitle": "Languages",
+  "lang1": "Korean — Native",
+  "lang2": "Japanese — C2 / Proficient · JLPT N1 (Perfect Score)",
+  "certTitle": "Certification",
+  "cert1": "JLPT N1 — Perfect Score (Japanese Language Proficiency Test, Level 1)",
+  "toolTitle": "Tools",
+  "tool1": "memoQ · Memsource (Phrase) — CAT tools",
+  "intTitle": "Interests",
+  "int1": "Web novels & fiction · RPG & indie games · Music (indie, new-age piano)",
+  "contact.title": "Let’s work together.",
+  "contact.lead": "For game localization, LQA/QC, webtoon, drama or book translation, email me or reach out on LinkedIn.",
+  "contact.emailLabel": "Email",
+  "contact.copy": "Copy email",
+  "contact.copied": "Copied!",
+  "contact.link": "LinkedIn ↗",
+  "footer.copy": "© 2026 Eunmi Lee.",
+  "footer.disc": "Game titles, logos, cover art and storefront images are shown for portfolio identification only; all rights belong to their respective owners.",
+  "footer.top": "Back to top ↑"
+ },
+ "ko": {
+  "doc.title": "이은미 — 일→한 게임·웹툰·출판 번역가",
+  "meta.desc": "일→한 게임·웹툰·출판 번역가 이은미의 포트폴리오. 11년 이상의 번역·LQA·QC 실적과 출간 도서.",
+  "a11y.skip": "본문으로 바로 가기",
+  "a11y.lang": "언어 선택",
+  "a11y.copied": "이메일 주소가 클립보드에 복사되었습니다.",
+  "a11y.copyfail": "자동으로 복사하지 못했습니다. 이메일 주소를 선택해 복사해 주세요.",
+  "brand": "이은미",
+  "nav.work": "대표 작업",
+  "nav.expertise": "전문 분야",
+  "nav.experience": "경력",
+  "nav.credentials": "학력·자격",
+  "nav.contact": "연락처",
+  "lang.kr": "한국어로 보기",
+  "lang.en": "영어로 보기",
+  "lang.jp": "일본어로 보기",
+  "hero.role": "일 → 한 번역가 · 게임·웹툰·출판 · LQA / QC",
+  "hero.name": "이은미",
+  "hero.lede": "11년 넘게 일본어를 한국어로 옮겨 왔습니다. 출시 약 27시간 만에 전 세계 100만 장을 돌파한 게임부터 웹툰과 만화, 드라마 대본, 그리고 일곱 권의 출간 도서까지. 원문의 결을 살리면서 한국어로 자연스럽게 읽히는 문장을 만듭니다.",
+  "hero.ctaWork": "대표 작업 보기",
+  "hero.ctaContact": "연락하기",
+  "hero.f1": "JLPT N1 만점",
+  "hero.f2": "교토대학교 문부과학성 국비 장학생",
+  "hero.f3": "한국 거주",
+  "contents.title": "차례",
+  "contents.1t": "대표 작업",
+  "contents.1s": "게임 · 출판 · LQA·QC",
+  "contents.2t": "전문 분야와 작업 방식",
+  "contents.2s": "번역·검수 분야 · memoQ·프레이즈 작업",
+  "contents.3t": "주요 경력",
+  "contents.3s": "2015 – 현재 · 번역 관련 경력 12개",
+  "contents.4t": "학력·자격",
+  "contents.4s": "교토대 · 경성대 · JLPT N1",
+  "stats.1v": "11+",
+  "stats.1l": "년 일→한 번역 경력",
+  "stats.2v": "80+",
+  "stats.2l": "만화·웹툰 QC 작품",
+  "stats.3v": "20+",
+  "stats.3l": "만화·웹툰 번역 작품",
+  "stats.4v": "7",
+  "stats.4l": "출간 도서(1종 예정)",
+  "stats.5v": "N1",
+  "stats.5l": "JLPT 만점",
+  "stats.6v": "MEXT",
+  "stats.6l": "국비 장학생 · 교토대학교",
+  "works.title": "대표 작업",
+  "works.lead": "이력서에 기재된 작품만 모았습니다. 번역·LQA·QC로 참여한 게임 출시작과 한국어로 펴낸 출판 도서이며, 이미지를 누르면 공식 페이지로 이동합니다.",
+  "filter.all": "전체",
+  "filter.games": "게임",
+  "filter.lqaqc": "LQA·QC",
+  "filter.books": "출판",
+  "filter.live.all": "대표 작업 11건을 모두 표시합니다.",
+  "filter.live.games": "게임 출시작 4건을 표시합니다.",
+  "filter.live.lqaqc": "LQA·QC 참여 게임 2건을 표시합니다.",
+  "filter.live.books": "출간 도서 7종과 출간 예정작 1종을 표시합니다.",
+  "games.title": "게임 출시작",
+  "games.note": "공식 스팀 대표 이미지 · 출시 성과는 공식 발표 기준",
+  "g1.tag": "번역",
+  "g1.title": "매지컬 프린세스",
+  "g1.alt": "Magical Princess",
+  "g1.meta": "Dragonbaby · 2026.04.27 출시",
+  "g1.s1v": "30만 장+",
+  "g1.s1l": "누적 판매",
+  "g1.s2v": "97%",
+  "g1.s2l": "한국어 스팀 리뷰 긍정률",
+  "g1.link": "스팀에서 보기 ↗",
+  "g1.altimg": "매지컬 프린세스 — 공식 스팀 대표 이미지",
+  "g2.tag": "번역",
+  "g2.title": "PUKEY GODDESS SHOT TRICK",
+  "g2.alt": "Steam 영문판 제목: Drunken Goddess Reflux",
+  "g2.meta": "MANTRA · 2026.12.08 출시",
+  "g2.s1v": "100만 장",
+  "g2.s1l": "출시 약 27시간 만에 전 세계 판매 (15개 언어)",
+  "g2.s2v": "95%",
+  "g2.s2l": "한국어 스팀 리뷰 긍정률",
+  "g2.link": "스팀에서 보기 ↗",
+  "g2.altimg": "PUKEY GODDESS SHOT TRICK — 공식 스팀 대표 이미지",
+  "g3.tag": "LQA",
+  "g3.title": "위대한 악녀: 릴리의 전략",
+  "g3.alt": "The Great Villainess: Strategy of Lily",
+  "g3.meta": "Dragonbaby · 2025.07.23 출시 · 턴제 전략",
+  "g3.desc": "Alliance Arts의 턴제 전략 게임에서 LQA(언어 품질 검수)를 담당했습니다.",
+  "g3.link": "스팀에서 보기 ↗",
+  "g3.altimg": "위대한 악녀: 릴리의 전략 — 공식 스팀 대표 이미지",
+  "g4.tag": "QC",
+  "g4.title": "융융 전파 신드롬",
+  "g4.alt": "Yunyun Syndrome!? Rhythm Psychosis",
+  "g4.meta": "Dragonbaby · MANTRA · 2026.04.23 출시 · 리듬 어드벤처",
+  "g4.desc": "Alliance Arts의 리듬 어드벤처 게임 QC를 담당했습니다.",
+  "g4.link": "스팀에서 보기 ↗",
+  "g4.altimg": "융융 전파 신드롬 — 공식 스팀 대표 이미지",
+  "also.title": "그 외 게임·앱 참여",
+  "also.note": "이력서에 작품명이 기재되지 않은 건",
+  "also.1": "레이싱 게임 콘텐츠 — 차량 제원·디자인·역사 텍스트 (Andovar, 2025.07)",
+  "also.2": "모바일 마작·RPG 게임 — 일→한 번역 (enkoline, 2022.01–2022.08)",
+  "also.3": "타로 앱 — 일→한 번역 검수 (glozinc, 2023.01–2023.03)",
+  "books.title": "출판 번역",
+  "books.note": "표지 이미지 출처: 알라딘 공식 도서 페이지",
+  "ui.aladin": "알라딘에서 보기 ↗",
+  "ui.tagBooks": "출판",
+  "b1.gloss": "도모다 아케미 지음 · 육아·아동정신의학",
+  "b1.pub": "북라이프 · 2019.01",
+  "b1.cover": "책 표지: 아이의 뇌에 상처 입히는 부모들",
+  "b2.gloss": "이시다 가쓰노리 지음 · 부모 교육",
+  "b2.pub": "북라이프 · 2019.09",
+  "b2.cover": "책 표지: 엄마의 말센스",
+  "b3.gloss": "캔들 스튜디오 다이칸야마 지음 · 아로마 공예",
+  "b3.pub": "커넥츠 · 2019.03",
+  "b3.cover": "책 표지: 나의 향을 담은 왁스 태블릿",
+  "b4.gloss": "히라야마 리에 지음 · 석고 공예",
+  "b4.pub": "커넥츠 · 2020.06",
+  "b4.cover": "책 표지: 석고 방향제",
+  "b5.gloss": "가와시타 가즈히코 · 다무라 요코 지음 · 자기계발",
+  "b5.pub": "글담출판 · 2020.02",
+  "b5.cover": "책 표지: 노오력 하지 않아도 잘되는 사람에게는 작은 습관이 있다",
+  "b6.gloss": "쓰무라 기쿠코 지음 · 장편소설",
+  "b6.pub": "샘터 · 2020.05",
+  "b6.cover": "책 표지: 이 세상에 쉬운 일은 없다",
+  "b7.gloss": "이즈미 유타카 지음 · 장편소설",
+  "b7.pub": "서사원 · 2024.12",
+  "b7.cover": "책 표지: 요코하마 코인 세탁소",
+  "b8.tag": "출간 예정",
+  "b8.title": "자녀교육서 1권",
+  "b8.gloss": "번역 완료 · 2027년 출간 예정",
+  "expertise.title": "전문 분야와 작업 방식",
+  "expertise.lead": "프로젝트에서 맡는 분야와 실제 작업 방식입니다.",
+  "e1t": "게임 로컬라이제이션 · LQA/QC",
+  "e1d": "일→한 번역, 언어 품질 검수(LQA), 교정·교열까지. 인디 게임부터 백만 장 판매작까지, 장르별 문체와 캐릭터 톤의 일관성을 지킵니다.",
+  "e2t": "웹툰·만화 번역",
+  "e2d": "일본 만화·웹툰 일→한 QC 80편 이상, 번역 20편 이상. 번역 지원자 샘플 테스트 평가도 맡고 있습니다.",
+  "e3t": "출판·문학 번역",
+  "e3d": "육아·자기계발·공예·소설까지 일본어 도서 7종을 번역 출간했고, 2027년 자녀교육서 1종의 출간을 앞두고 있습니다.",
+  "e4t": "드라마·영화·자막",
+  "e4d": "드라마 대본(일본어로 현지화된 태국 드라마 포함), 호시노 겐 내한 공연 인터미션 영상 자막, 국내 개봉 일본 영화 2편의 번역 감수.",
+  "e5t": "용어집·스타일가이드",
+  "e5d": "장기 시리즈의 용어와 톤을 일관되게 관리하고, 정확한 납기와 빠른 피드백 반영으로 작업합니다.",
+  "wf.title": "작업 방식",
+  "wf.toolLabel": "사용 툴",
+  "st1t": "자료 확인",
+  "st1d": "원문·용어집·스타일가이드·캐릭터 설정을 먼저 검토합니다.",
+  "st2t": "memoQ·Memsource(Phrase)로 번역",
+  "st2d": "고객의 용어집과 번역 메모리를 활용해 용어를 일관되게 맞춥니다.",
+  "st3t": "자체 검수",
+  "st3d": "캐릭터 톤, 말투, 자연스러운 구어체, 용어 일관성을 다시 점검합니다.",
+  "st4t": "납품·피드백",
+  "st4d": "기한에 맞춰 납품하고, 클라이언트·LQA 피드백을 빠르게 반영합니다.",
+  "career.title": "주요 경력",
+  "career.lead": "2015년부터 현재까지의 번역·현지화·출판 경력과 이전 해외영업 경력입니다. 기간은 이력서 기준입니다.",
+  "grp1": "게임·웹툰·미디어",
+  "grp2": "출판·웹소설",
+  "grp3": "이전 직장 경력",
+  "e1.role": "프리랜서 번역가 / QC / LQA",
+  "e1.org": "Dragonbaby (일본)",
+  "e1.date": "2025.07 – 현재",
+  "e1.b1": "게임·웹툰·소설·드라마 일→한 전문 번역 및 현지화",
+  "e1.b2": "일→한 번역: Magical Princess (게임)",
+  "e1.b3": "LQA: 위대한 악녀: 릴리의 전략 (턴제 전략 게임)",
+  "e1.b4": "QC: Yunyun Syndrome!? (게임)",
+  "e1.b5": "장르별 문체·캐릭터 톤 및 일관성 유지, 자연스러운 구어체·문화적 뉘앙스 적응",
+  "e2.role": "프리랜서 번역가 / QC",
+  "e2.org": "MANTRA (일본)",
+  "e2.date": "2025.01 – 현재",
+  "e2.b1": "일→한 번역: PUKEY GODDESS SHOT TRICK (게임), 로맨스 판타지 웹툰",
+  "e2.b2": "QC: Yunyun Syndrome!? (게임)",
+  "e2.b3": "게임 LQA·QC·교정/교열",
+  "e3.role": "번역가 · 샘플테스트 평가자",
+  "e3.org": "보이스루 (voithru, 서울)",
+  "e3.date": "2021.10 – 현재",
+  "e3.b1": "한→일 로맨스 판타지·판타지 웹소설 400화 번역 및 QC",
+  "e3.b2": "일본 만화(웹툰) 일→한 QC 80편 이상 · 번역 20편 이상",
+  "e3.b3": "일본 만화 번역 지원자 샘플 테스트 평가 담당",
+  "e3.b4": "용어집·스타일가이드 관리, 말뭉치·전사 및 평가 가이드라인 작업",
+  "e4.role": "번역가",
+  "e4.org": "드림팩토리 (Dream Factory, 서울)",
+  "e4.date": "2024.03 – 2025.12",
+  "e4.b1": "드라마 대본 일→한 번역",
+  "e4.b2": "일본어 현지화 태국 드라마 대본 일→한 번역",
+  "e5.role": "원어민 감수 (Native Checker)",
+  "e5.org": "극장 개봉 영화 프로젝트",
+  "e5.date": "2025.07 – 2025.09",
+  "e5.b1": "국내 개봉 일본 영화 2편 번역 감수",
+  "e6.role": "자막 번역가",
+  "e6.org": "JVCKENWOOD Video Tech Corporation",
+  "e6.date": "2025.07 – 2025.09",
+  "e6.b1": "일본 가수 호시노 겐 내한 공연 인터미션 영상 자막 번역",
+  "e7.role": "번역가",
+  "e7.org": "Andovar",
+  "e7.date": "2025.07",
+  "e7.b1": "레이싱 게임 콘텐츠 번역 (차량 제원·디자인·역사 텍스트)",
+  "e8.role": "번역가 · 강사",
+  "e8.org": "레아이랩 (Reailab, 서울)",
+  "e8.date": "2023.10 – 2025.05",
+  "e8.b1": "BL 만화 일→한 번역 3편",
+  "e8.b2": "일→한 만화 번역 강의 진행",
+  "e9.role": "원어민 감수",
+  "e9.org": "개인 의뢰",
+  "e9.date": "2024.01 – 2024.12",
+  "e9.b1": "한국 드라마 3편 원어민 감수",
+  "e10.role": "번역가 · 검수",
+  "e10.org": "glozinc / enkoline (서울)",
+  "e10.date": "2022.01 – 2023.03",
+  "e10.b1": "glozinc (2023.01 – 2023.03): 타로 앱 일→한 번역 검수",
+  "e10.b2": "enkoline (2022.01 – 2022.08): 모바일 마작 게임 및 RPG 게임 일→한 번역",
+  "e11.role": "도서 번역가",
+  "e11.org": "번역에이전시 (translation.co.kr, 서울)",
+  "e11.date": "2018.08 – 현재",
+  "e11.b1": "일본어 도서 7종 번역 출간 (2019~2024) — 육아·자기계발·취미·소설",
+  "e11.b2": "자녀교육서 1권 번역 완료 (2027년 출간 예정)",
+  "e12.role": "웹소설 번역가",
+  "e12.org": "넥스큐브 / 루빌 (서울)",
+  "e12.date": "2015.05 – 2017.05",
+  "e12.b1": "넥스큐브 (2016.02 – 2017.05): BL 소설 일→한 번역 10편",
+  "e12.b2": "루빌 (2015.05 – 2015.10): BL 소설 일→한 번역 2편",
+  "e13.role": "해외영업 매니저",
+  "e13.org": "유어즈 (YOURZ Co., Ltd., 안양)",
+  "e13.date": "2002.03 – 2008.02",
+  "e13.b1": "아웃도어 용품(콜맨 텐트·침낭·테이블·그릴 등) 제조·수출 무역 해외영업 6년",
+  "e13.b2": "바이어 커뮤니케이션, 발주·납기 관리, 품질 검수",
+  "cred.title": "학력·자격·역량",
+  "cred.lead": "학력과 언어 능력, 자격 및 사용 툴입니다.",
+  "eduTitle": "학력",
+  "edu1": "경성대학교 일어일문학과 학사 — 부산 · 2002년 졸업",
+  "edu2": "교토대학교 문부과학성 국비장학생 연수 (일본어·일본문화 연구) — 일본 교토 · 2001",
+  "langTitle": "언어 능력",
+  "lang1": "한국어 — 모국어",
+  "lang2": "일본어 — 최상급(C2) · JLPT N1 만점",
+  "certTitle": "자격증",
+  "cert1": "JLPT N1 (만점) — 일본어능력시험 1급",
+  "toolTitle": "활용 툴",
+  "tool1": "memoQ · Memsource(Phrase) — 번역 지원 툴 (CAT)",
+  "intTitle": "관심 분야",
+  "int1": "웹소설·장르소설 · RPG·인디 게임 · 음악 (인디, 뉴에이지 피아노)",
+  "contact.title": "연락 주세요.",
+  "contact.lead": "게임 번역·LQA/QC·웹툰·드라마·출판 번역 문의는 이메일이나 링크드인으로 연락 주세요.",
+  "contact.emailLabel": "이메일",
+  "contact.copy": "이메일 복사",
+  "contact.copied": "복사됨!",
+  "contact.link": "LinkedIn ↗",
+  "footer.copy": "© 2026 이은미.",
+  "footer.disc": "게임 작품명·로고·표지 이미지·스토어 이미지는 작품 소개 목적으로만 사용하며, 모든 권리는 각 권리자에게 있습니다.",
+  "footer.top": "맨 위로 ↑"
+ },
+ "ja": {
+  "doc.title": "イ・ウンミ — 日韓ゲーム・ウェブトゥーン・出版翻訳者",
+  "meta.desc": "日韓ゲーム・ウェブトゥーン・出版翻訳者のイ・ウンミのポートフォリオ。11年以上の翻訳・LQA・QC実績と刊行書籍。",
+  "a11y.skip": "本文へスキップ",
+  "a11y.lang": "言語を選択",
+  "a11y.copied": "メールアドレスをクリップボードにコピーしました。",
+  "a11y.copyfail": "自動でコピーできませんでした。メールアドレスを選択してコピーしてください。",
+  "brand": "イ・ウンミ",
+  "nav.work": "実績",
+  "nav.expertise": "専門分野",
+  "nav.experience": "経歴",
+  "nav.credentials": "学歴・資格",
+  "nav.contact": "お問い合わせ",
+  "lang.kr": "韓国語で見る",
+  "lang.en": "英語で見る",
+  "lang.jp": "日本語で見る",
+  "hero.role": "日 → 韓 翻訳者 · ゲーム・ウェブトゥーン・出版 · LQA / QC",
+  "hero.name": "イ・ウンミ",
+  "hero.lede": "11年以上にわたり、日本語を「韓国語として自然に読める」言葉へ訳してきました。発売から約27時間で世界100万本を突破したゲームから、ウェブトゥーンや漫画、ドラマ脚本、そして7冊の刊行書籍まで。原文のニュアンスを大切にしながら、韓国の読者にすんなり届く文章に仕上げます。",
+  "hero.ctaWork": "実績を見る",
+  "hero.ctaContact": "お問い合わせ",
+  "hero.f1": "JLPT N1 満点",
+  "hero.f2": "京都大学 文部科学省国費留学生",
+  "hero.f3": "韓国在住",
+  "contents.title": "もくじ",
+  "contents.1t": "実績",
+  "contents.1s": "ゲーム · 出版 · LQA・QC",
+  "contents.2t": "専門分野と進め方",
+  "contents.2s": "翻訳・監修分野 · memoQ・Phraseでの進行",
+  "contents.3t": "主な経歴",
+  "contents.3s": "2015年 – 現在 · 翻訳関連12件",
+  "contents.4t": "学歴・資格",
+  "contents.4s": "京都大 · 慶星大 · JLPT N1",
+  "stats.1v": "11+",
+  "stats.1l": "年の日韓翻訳キャリア",
+  "stats.2v": "80+",
+  "stats.2l": "漫画・ウェブトゥーンQC作品",
+  "stats.3v": "20+",
+  "stats.3l": "漫画・ウェブトゥーン翻訳作品",
+  "stats.4v": "7",
+  "stats.4l": "刊行書籍（1点予定）",
+  "stats.5v": "N1",
+  "stats.5l": "JLPT 満点",
+  "stats.6v": "MEXT",
+  "stats.6l": "国費留学生 · 京都大学",
+  "works.title": "実績",
+  "works.lead": "職務経歴書に記載のある作品のみを掲載しています。翻訳・LQA・QCで携わったゲーム作品と、韓国語で刊行した出版翻訳です。画像をタップすると公式ページが開きます。",
+  "filter.all": "すべて",
+  "filter.games": "ゲーム",
+  "filter.lqaqc": "LQA・QC",
+  "filter.books": "出版",
+  "filter.live.all": "実績11件をすべて表示しています。",
+  "filter.live.games": "ゲーム実績4件を表示しています。",
+  "filter.live.lqaqc": "LQA・QC担当のゲーム2件を表示しています。",
+  "filter.live.books": "刊行書籍7点と刊行予定1点を表示しています。",
+  "games.title": "ゲーム実績",
+  "games.note": "Steam公式ストア画像 · 発売実績は公式発表に基づく",
+  "g1.tag": "翻訳",
+  "g1.title": "まじかる☆プリンセス",
+  "g1.alt": "Magical Princess",
+  "g1.meta": "Dragonbaby（日本）· 2026年4月27日リリース",
+  "g1.s1v": "30万本+",
+  "g1.s1l": "累計販売本数",
+  "g1.s2v": "97%",
+  "g1.s2l": "韓国語Steamレビュー好評率",
+  "g1.link": "Steamで見る ↗",
+  "g1.altimg": "まじかる☆プリンセス — Steam公式ストア画像",
+  "g2.tag": "翻訳",
+  "g2.title": "PUKEY GODDESS SHOT TRICK",
+  "g2.alt": "Steam英語版タイトル：Drunken Goddess Reflux",
+  "g2.meta": "MANTRA（日本）· 2026年12月8日リリース",
+  "g2.s1v": "100万本",
+  "g2.s1l": "発売約27時間で世界累計（15言語）",
+  "g2.s2v": "95%",
+  "g2.s2l": "韓国語Steamレビュー好評率",
+  "g2.link": "Steamで見る ↗",
+  "g2.altimg": "PUKEY GODDESS SHOT TRICK — Steam公式ストア画像",
+  "g3.tag": "LQA",
+  "g3.title": "大悪逆令嬢 ストラテジーオブリリィ",
+  "g3.alt": "The Great Villainess: Strategy of Lily",
+  "g3.meta": "Dragonbaby（日本）· 2025年7月23日リリース · ターン制ストラテジー",
+  "g3.desc": "Alliance Artsがパブリッシュするターン制ストラテジー作品のLQA（言語品質保証）を担当しました。",
+  "g3.link": "Steamで見る ↗",
+  "g3.altimg": "大悪逆令嬢 ストラテジーオブリリィ — Steam公式ストア画像",
+  "g4.tag": "QC",
+  "g4.title": "ゆんゆん電波シンドローム",
+  "g4.alt": "Yunyun Syndrome!? Rhythm Psychosis",
+  "g4.meta": "Dragonbaby・MANTRA · 2026年4月23日リリース · リズムアドベンチャー",
+  "g4.desc": "Alliance Artsのリズムアドベンチャー作品でQCを担当しました。",
+  "g4.link": "Steamで見る ↗",
+  "g4.altimg": "ゆんゆん電波シンドローム — Steam公式ストア画像",
+  "also.title": "その他のゲーム・アプリ実績",
+  "also.note": "職務経歴書に作品名の記載なし",
+  "also.1": "レーシングゲームのコンテンツ — 車両スペック・デザイン・歴史 (Andovar, 2025.07)",
+  "also.2": "モバイル麻雀・RPG — 日韓翻訳 (enkoline, 2022.01–2022.08)",
+  "also.3": "タロットアプリ — 日韓翻訳チェック (glozinc, 2023.01–2023.03)",
+  "books.title": "出版翻訳",
+  "books.note": "表紙画像はAladin公式書籍ページより",
+  "ui.aladin": "Aladinで見る ↗",
+  "ui.tagBooks": "出版",
+  "b1.gloss": "原題『子どもの脳を傷つける親たち』／ドモダ・アケミ・著",
+  "b1.pub": "Booklife · 2019年1月",
+  "b1.cover": "書影：아이의 뇌에 상처 입히는 부모들",
+  "b2.gloss": "原題『子どもの自己肯定感を高める10の魔法のことば』／イシダ・カツノリ・著",
+  "b2.pub": "Booklife · 2019年9月",
+  "b2.cover": "書影：엄마의 말센스",
+  "b3.gloss": "原題『かんたん手づくり! アロマワックスサシェ』／キャンドル・スタジオ・ダイカンヤマ・著",
+  "b3.pub": "Connects · 2019年3月",
+  "b3.cover": "書影：나의 향을 담은 왁스 태블릿",
+  "b4.gloss": "アロマクラフト／ヒラヤマ・リエ・著",
+  "b4.pub": "Connects · 2020年6月",
+  "b4.cover": "書影：석고 방향제",
+  "b5.gloss": "原題『ざんねんな努力』／カワシタ・カズヒコ、タムラ・ヨウコ・著",
+  "b5.pub": "Geuldham · 2020年2月",
+  "b5.cover": "書影：노오력 하지 않아도 잘되는 사람에게는 작은 습관이 있다",
+  "b6.gloss": "原題『この世にたやすい仕事はない』／ツムラ・キクコ・著",
+  "b6.pub": "Samtoh · 2020年5月",
+  "b6.cover": "書影：이 세상에 쉬운 일은 없다",
+  "b7.gloss": "長編小説／イズミ・ユタカ・著",
+  "b7.pub": "Seosawon · 2024年12月",
+  "b7.cover": "書影：요코하마 코인 세탁소",
+  "b8.tag": "刊行予定",
+  "b8.title": "育児・教育書 1冊",
+  "b8.gloss": "翻訳完了 · 2027年刊行予定",
+  "expertise.title": "専門分野と進め方",
+  "expertise.lead": "プロジェクトで担える分野と、実際の進め方です。",
+  "e1t": "ゲームローカライゼーション・LQA/QC",
+  "e1d": "日韓翻訳からLQA、校正・校閲まで。インディー作品から100万本超えのタイトルまで、ジャンルごとの文体とキャラクターの口調を一貫させます。",
+  "e2t": "ウェブトゥーン・漫画翻訳",
+  "e2d": "日本漫画・ウェブトゥーンの日韓QC 80作品以上、翻訳20作品以上。翻訳応募者のサンプルテスト評価も担当しています。",
+  "e3t": "出版・文学翻訳",
+  "e3d": "育児・自己啓発・クラフト・小説と、日本語書籍を7点翻訳刊行。2027年には育児・教育書1点の刊行を予定しています。",
+  "e4t": "ドラマ・映画・字幕",
+  "e4d": "ドラマ脚本（日本語ローカライズ版タイドラマ含む）、星野源の韓国公演インターミッション映像の字幕、韓国公開の日本映画2作品の翻訳監修。",
+  "e5t": "用語集・スタイルガイド",
+  "e5d": "長期シリーズの用語とトーンを一貫して管理し、納期厳守とフィードバックへの迅速な対応を心がけています。",
+  "wf.title": "進め方",
+  "wf.toolLabel": "使用ツール",
+  "st1t": "資料確認",
+  "st1d": "原文・用語集・スタイルガイド・キャラクター設定を最初に確認します。",
+  "st2t": "memoQ・Phraseで翻訳",
+  "st2d": "クライアントの用語集と翻訳メモリを活用し、用語を一貫させます。",
+  "st3t": "セルフチェック",
+  "st3d": "キャラクターの口調、文体、自然な口語、用語の一貫性を再確認します。",
+  "st4t": "納品・フィードバック",
+  "st4d": "納期を守って納品し、クライアントやLQAからのフィードバックに迅速に反映します。",
+  "career.title": "主な経歴",
+  "career.lead": "2015年から現在までの翻訳・ローカライズ・出版の経歴と、以前の海外営業経験です。期間は職務経歴書に基づきます。",
+  "grp1": "ゲーム・ウェブトゥーン・メディア",
+  "grp2": "出版・Web小説",
+  "grp3": "その他の職歴",
+  "e1.role": "フリーランス翻訳者／QC／LQA",
+  "e1.org": "Dragonbaby（日本）",
+  "e1.date": "2025年7月 – 現在",
+  "e1.b1": "ゲーム／ウェブトゥーン／小説／ドラマの日韓翻訳・ローカライズ",
+  "e1.b2": "日韓翻訳：『Magical Princess』（ゲーム）",
+  "e1.b3": "LQA：『大悪逆令嬢 ストラテジーオブリリィ』（ターン制ストラテジー）",
+  "e1.b4": "QC：『Yunyun Syndrome!?』（ゲーム）",
+  "e1.b5": "ジャンル別の文体・口調・キャラクター設定の統一、自然な口語表現・文化的ニュアンスのローカライズ",
+  "e2.role": "フリーランス翻訳者／QC",
+  "e2.org": "MANTRA（日本）",
+  "e2.date": "2025年1月 – 現在",
+  "e2.b1": "日韓翻訳：『PUKEY GODDESS SHOT TRICK』（ゲーム）、ロマンスファンタジー ウェブトゥーン",
+  "e2.b2": "QC：『Yunyun Syndrome!?』（ゲーム）",
+  "e2.b3": "ゲームLQA・QC・校正",
+  "e3.role": "翻訳者・トライアル評価者",
+  "e3.org": "voithru（韓国・ソウル）",
+  "e3.date": "2021年10月 – 現在",
+  "e3.b1": "韓日ロマンスファンタジー・ファンタジーWeb小説 400話分の翻訳・QC",
+  "e3.b2": "日本漫画（ウェブトゥーン）の日韓QC 80作品以上・翻訳20作品以上",
+  "e3.b3": "日本漫画翻訳の応募者向けサンプルテスト評価",
+  "e3.b4": "用語集・スタイルガイド管理、コーパス・文字起こし・評価ガイドライン",
+  "e4.role": "翻訳者",
+  "e4.org": "Dream Factory Co., Ltd.（韓国・ソウル）",
+  "e4.date": "2024年3月 – 2025年12月",
+  "e4.b1": "ドラマ脚本の日韓翻訳",
+  "e4.b2": "日本語ローカライズ済みタイドラマ脚本の日韓翻訳",
+  "e5.role": "ネイティブチェック",
+  "e5.org": "劇場公開映画プロジェクト",
+  "e5.date": "2025年7月 – 2025年9月",
+  "e5.b1": "韓国で劇場公開された日本映画2作品の翻訳監修",
+  "e6.role": "字幕翻訳者",
+  "e6.org": "JVCKENWOOD Video Tech Corporation",
+  "e6.date": "2025年7月 – 2025年9月",
+  "e6.b1": "星野源 韓国公演 インターミッション映像の字幕翻訳",
+  "e7.role": "翻訳者",
+  "e7.org": "Andovar",
+  "e7.date": "2025年7月",
+  "e7.b1": "レーシングゲームのコンテンツ翻訳（車両スペック・デザイン・歴史解説）",
+  "e8.role": "翻訳者・講師",
+  "e8.org": "Reailab（韓国・ソウル）",
+  "e8.date": "2023年10月 – 2025年5月",
+  "e8.b1": "BL漫画の日韓翻訳（3作品）",
+  "e8.b2": "日韓漫画翻訳講座の講師",
+  "e9.role": "ネイティブチェック",
+  "e9.org": "個人依頼",
+  "e9.date": "2024年1月 – 2024年12月",
+  "e9.b1": "韓国ドラマ3作品のネイティブチェック",
+  "e10.role": "翻訳者・チェッカー",
+  "e10.org": "glozinc／enkoline（韓国・ソウル）",
+  "e10.date": "2022年1月 – 2023年3月",
+  "e10.b1": "glozinc（2023年1月 – 3月）：タロットアプリの日韓翻訳チェック",
+  "e10.b2": "enkoline（2022年1月 – 8月）：モバイル麻雀ゲーム・RPGの日韓翻訳",
+  "e11.role": "書籍翻訳者",
+  "e11.org": "translation.co.kr（韓国・ソウル）",
+  "e11.date": "2018年8月 – 現在",
+  "e11.b1": "日本語書籍7点を翻訳刊行（2019〜2024年）— 育児・自己啓発・趣味・小説",
+  "e11.b2": "育児・教育書1点の翻訳完了（2027年刊行予定）",
+  "e12.role": "Web小説翻訳者",
+  "e12.org": "nexcube／ruvill（韓国・ソウル）",
+  "e12.date": "2015年5月 – 2017年5月",
+  "e12.b1": "nexcube（2016年2月 – 2017年5月）：BL小説の日韓翻訳10作品",
+  "e12.b2": "ruvill（2015年5月 – 10月）：BL小説の日韓翻訳2作品",
+  "e13.role": "海外営業担当",
+  "e13.org": "YOURZ Co., Ltd.（韓国・安養）",
+  "e13.date": "2002年3月 – 2008年2月",
+  "e13.b1": "アウトドア用品（コールマン社テント・寝袋・テーブル・グリル等）の輸出貿易で海外営業を6年担当",
+  "e13.b2": "海外バイヤー対応、受発注・納期管理、品質検品",
+  "cred.title": "学歴・資格",
+  "cred.lead": "学歴と言語能力、資格、使用ツールです。",
+  "eduTitle": "学歴",
+  "edu1": "慶星大学校 日語日文学科 卒業（学士）— 韓国・釜山 · 2002年",
+  "edu2": "京都大学 文部科学省国費留学生研修（日本語・日本文化研究）— 日本・京都 · 2001年",
+  "langTitle": "語学力",
+  "lang1": "韓国語 — 母語（ネイティブ）",
+  "lang2": "日本語 — 最上級（C2）· JLPT N1 満点",
+  "certTitle": "資格",
+  "cert1": "日本語能力試験 JLPT N1（満点）",
+  "toolTitle": "使用ツール",
+  "tool1": "memoQ · Memsource (Phrase) — CATツール",
+  "intTitle": "趣味・関心",
+  "int1": "ウェブ小説・エンタメ小説 · RPG・インディーゲーム · 音楽（インディー、ニューエイジピアノ）",
+  "contact.title": "お気軽にご連絡ください。",
+  "contact.lead": "ゲームの翻訳・LQA/QC・ウェブトゥーン・ドラマ・出版翻訳のご相談は、メールまたはLinkedInからお問い合わせください。",
+  "contact.emailLabel": "メール",
+  "contact.copy": "メールアドレスをコピー",
+  "contact.copied": "コピーしました！",
+  "contact.link": "LinkedIn ↗",
+  "footer.copy": "© 2026 イ・ウンミ.",
+  "footer.disc": "ゲームタイトル・ロゴ・表紙画像・ストア画像は作品紹介のみを目的としており、権利は各権利者に帰属します。",
+  "footer.top": "ページ上部へ ↑"
+ }
+};
+  var LANGS = ["en","ko","ja"];
+  var STORE_KEY = "eunmi-portfolio.lang";
+  var EMAIL = "sizkulee@naver.com";
+  var current = "en";
+  var root = document.documentElement;
+
+  function storeGet(){
+    try { return window.localStorage.getItem(STORE_KEY); } catch(e){ return null; }
+  }
+  function storeSet(v){
+    try { window.localStorage.setItem(STORE_KEY, v); } catch(e){}
+  }
+  function dictHas(d, k){ return Object.prototype.hasOwnProperty.call(d, k); }
+
+  function applyLang(lang){
+    if (LANGS.indexOf(lang) === -1) lang = "en";
+    var dict = I18N[lang];
+    if (!dict) return;
+    current = lang;
+    root.setAttribute("lang", lang);
+    document.title = dict["doc.title"];
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute("content", dict["meta.desc"]);
+
+    var els = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < els.length; i++){
+      var k = els[i].getAttribute("data-i18n");
+      if (dictHas(dict, k)) els[i].textContent = dict[k];
+    }
+    var alts = document.querySelectorAll("[data-i18n-alt]");
+    for (var j = 0; j < alts.length; j++){
+      var ka = alts[j].getAttribute("data-i18n-alt");
+      if (dictHas(dict, ka)) alts[j].setAttribute("alt", dict[ka]);
+    }
+    var arias = document.querySelectorAll("[data-i18n-aria]");
+    for (var m = 0; m < arias.length; m++){
+      var kb = arias[m].getAttribute("data-i18n-aria");
+      if (dictHas(dict, kb)) arias[m].setAttribute("aria-label", dict[kb]);
+    }
+    var btns = document.querySelectorAll(".lang-btn");
+    for (var b = 0; b < btns.length; b++){
+      btns[b].setAttribute("aria-pressed", String(btns[b].getAttribute("data-lang") === lang));
+    }
+    var copyLabel = document.getElementById("copy-label");
+    if (copyLabel) copyLabel.textContent = dict["contact.copy"];
+    var copyBtn = document.getElementById("copy-email");
+    if (copyBtn) copyBtn.classList.remove("is-copied");
+    var status = document.getElementById("copy-status");
+    if (status) status.textContent = "";
+    // refresh live message of active filter
+    var active = document.querySelector(".chip[data-filter][aria-pressed='true']");
+    if (active && filterSeen) setFilter(active.getAttribute("data-filter"), false);
+  }
+
+  var langBtns = document.querySelectorAll(".lang-btn");
+  for (var i = 0; i < langBtns.length; i++){
+    langBtns[i].addEventListener("click", function(){
+      var lang = this.getAttribute("data-lang");
+      applyLang(lang);
+      storeSet(lang);
+    });
+  }
+
+  /* ---------- filter chips ---------- */
+  var chips = document.querySelectorAll(".chip[data-filter]");
+  var gameGallery = document.getElementById("gallery-games");
+  var bookGallery = document.getElementById("gallery-books");
+  var gameCards = document.querySelectorAll(".game-card[data-roles]");
+  var liveEl = document.getElementById("filter-live");
+  var filterSeen = false;
+
+  function setFilter(f, announce){
+    var c;
+    for (c = 0; c < chips.length; c++){
+      chips[c].setAttribute("aria-pressed", String(chips[c].getAttribute("data-filter") === f));
+    }
+    var showGames = (f === "all" || f === "games" || f === "lqaqc");
+    var showBooks = (f === "all" || f === "books");
+    if (gameGallery) gameGallery.hidden = !showGames;
+    if (bookGallery) bookGallery.hidden = !showBooks;
+    for (c = 0; c < gameCards.length; c++){
+      var roles = " " + (gameCards[c].getAttribute("data-roles") || "") + " ";
+      var visible = true;
+      if (f === "lqaqc") visible = roles.indexOf(" lqa ") !== -1 || roles.indexOf(" qc ") !== -1;
+      gameCards[c].hidden = !visible;
+    }
+    if (announce && liveEl){
+      var dict = I18N[current];
+      var key = "filter.live." + f;
+      liveEl.textContent = (dict && dict[key]) ? dict[key] : "";
+    }
+    filterSeen = true;
+  }
+  for (var c2 = 0; c2 < chips.length; c2++){
+    chips[c2].addEventListener("click", function(){
+      setFilter(this.getAttribute("data-filter"), true);
+    });
+  }
+
+  /* ---------- copy email ---------- */
+  var copyBtn = document.getElementById("copy-email");
+  var copyLabelEl = document.getElementById("copy-label");
+  var statusEl = document.getElementById("copy-status");
+  var copyTimer = null;
+
+  function legacyCopy(text){
+    var ok = false;
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.left = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+    } catch(e){ ok = false; }
+    return ok;
+  }
+
+  function showCopyResult(ok){
+    var dict = I18N[current] || I18N.en;
+    if (copyLabelEl) copyLabelEl.textContent = ok ? dict["contact.copied"] : dict["contact.copy"];
+    if (statusEl) statusEl.textContent = ok ? dict["a11y.copied"] : dict["a11y.copyfail"];
+    if (copyBtn) copyBtn.classList.toggle("is-copied", !!ok);
+    if (copyTimer) clearTimeout(copyTimer);
+    copyTimer = setTimeout(function(){
+      if (copyLabelEl) copyLabelEl.textContent = (I18N[current] || I18N.en)["contact.copy"];
+      if (copyBtn) copyBtn.classList.remove("is-copied");
+    }, 2600);
+  }
+
+  if (copyBtn){
+    copyBtn.addEventListener("click", function(){
+      var done = function(ok){
+        if (!ok) ok = legacyCopy(EMAIL);
+        showCopyResult(ok);
+        if (!ok){
+          var mail = document.querySelector(".email-link");
+          if (mail){
+            try {
+              var range = document.createRange();
+              range.selectNodeContents(mail);
+              var sel = window.getSelection();
+              sel.removeAllRanges();
+              sel.addRange(range);
+            } catch(e){}
+          }
+        }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        try {
+          navigator.clipboard.writeText(EMAIL).then(function(){ done(true); }, function(){ done(false); });
+          return;
+        } catch(e){}
+      }
+      done(false);
+    });
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  var reduce = false;
+  try { reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch(e){}
+  if (!("IntersectionObserver" in window) || reduce){
+    for (var r = 0; r < revealEls.length; r++) revealEls[r].classList.add("is-in");
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      for (var n = 0; n < entries.length; n++){
+        if (entries[n].isIntersecting){
+          entries[n].target.classList.add("is-in");
+          io.unobserve(entries[n].target);
+        }
+      }
+    }, { rootMargin: "0px 0px -7% 0px", threshold: 0.06 });
+    for (var r2 = 0; r2 < revealEls.length; r2++) io.observe(revealEls[r2]);
+  }
+
+  /* ---------- boot ---------- */
+  var saved = storeGet();
+  applyLang(saved && I18N[saved] ? saved : "en");
+  setFilter("all", false);
+})();
+</script>
+</body>
+</html>
